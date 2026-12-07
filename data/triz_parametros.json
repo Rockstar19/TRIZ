@@ -1,0 +1,238 @@
+{
+  "parametros": [
+    {
+      "n": 1,
+      "nombre": "Peso del objeto en movimiento",
+      "categoria": "Masa / Peso",
+      "aplicacion": "Aligeramiento estructural, análisis inercial"
+    },
+    {
+      "n": 2,
+      "nombre": "Peso del objeto estático",
+      "categoria": "Masa / Peso",
+      "aplicacion": "Aligeramiento estructural, análisis inercial"
+    },
+    {
+      "n": 3,
+      "nombre": "Longitud del objeto en movimiento",
+      "categoria": "Dimensión",
+      "aplicacion": "Control dimensional, cadenas de tolerancias"
+    },
+    {
+      "n": 4,
+      "nombre": "Longitud del objeto estático",
+      "categoria": "Dimensión",
+      "aplicacion": "Control dimensional, cadenas de tolerancias"
+    },
+    {
+      "n": 5,
+      "nombre": "Área del objeto en movimiento",
+      "categoria": "Área",
+      "aplicacion": "Superficies funcionales, tribología, transferencia de calor"
+    },
+    {
+      "n": 6,
+      "nombre": "Área del objeto estático",
+      "categoria": "Área",
+      "aplicacion": "Superficies funcionales, tribología, transferencia de calor"
+    },
+    {
+      "n": 7,
+      "nombre": "Volumen del objeto en movimiento",
+      "categoria": "Volumen",
+      "aplicacion": "Diseño compacto, empaquetamiento, envolvente"
+    },
+    {
+      "n": 8,
+      "nombre": "Volumen del objeto estático",
+      "categoria": "Volumen",
+      "aplicacion": "Diseño compacto, empaquetamiento, envolvente"
+    },
+    {
+      "n": 9,
+      "nombre": "Velocidad",
+      "categoria": "Cinemática",
+      "aplicacion": "Relaciones de transmisión, velocidades críticas"
+    },
+    {
+      "n": 10,
+      "nombre": "Fuerza",
+      "categoria": "Fuerzas y esfuerzos",
+      "aplicacion": "Análisis estático y dinámico, FEM estructural"
+    },
+    {
+      "n": 11,
+      "nombre": "Estrés / Presión",
+      "categoria": "Fuerzas y esfuerzos",
+      "aplicacion": "Análisis estático y dinámico, FEM estructural"
+    },
+    {
+      "n": 12,
+      "nombre": "Forma",
+      "categoria": "Geometría",
+      "aplicacion": "Perfil de dientes, geometría de carcasa, nervaduras"
+    },
+    {
+      "n": 13,
+      "nombre": "Estabilidad de composición del objeto",
+      "categoria": "Estabilidad",
+      "aplicacion": "Diseño robusto, estabilidad vibratoria y modal"
+    },
+    {
+      "n": 14,
+      "nombre": "Resistencia / Fuerza estructural",
+      "categoria": "Resistencia",
+      "aplicacion": "Selección de materiales, resistencia a flexión y contacto"
+    },
+    {
+      "n": 15,
+      "nombre": "Duración de acción del objeto en movimiento",
+      "categoria": "Vida útil",
+      "aplicacion": "Durabilidad, vida de rodamientos, desgaste"
+    },
+    {
+      "n": 16,
+      "nombre": "Duración de acción del objeto estático",
+      "categoria": "Vida útil",
+      "aplicacion": "Durabilidad, vida de rodamientos, desgaste"
+    },
+    {
+      "n": 17,
+      "nombre": "Temperatura",
+      "categoria": "Térmica",
+      "aplicacion": "Gestión térmica, dilataciones, lubricación"
+    },
+    {
+      "n": 18,
+      "nombre": "Iluminación / Intensidad",
+      "categoria": "Óptica / Señal",
+      "aplicacion": "Instrumentación, sensores ópticos, señalización"
+    },
+    {
+      "n": 19,
+      "nombre": "Uso de energía del objeto en movimiento",
+      "categoria": "Energía",
+      "aplicacion": "Eficiencia energética, pérdidas por fricción"
+    },
+    {
+      "n": 20,
+      "nombre": "Uso de energía del objeto estático",
+      "categoria": "Energía",
+      "aplicacion": "Eficiencia energética, pérdidas por fricción"
+    },
+    {
+      "n": 21,
+      "nombre": "Potencia",
+      "categoria": "Potencia",
+      "aplicacion": "Dimensionamiento de motores y actuadores"
+    },
+    {
+      "n": 22,
+      "nombre": "Pérdida de energía",
+      "categoria": "Pérdidas energéticas",
+      "aplicacion": "Rendimiento de la transmisión, pérdidas por engrane"
+    },
+    {
+      "n": 23,
+      "nombre": "Pérdida de sustancia",
+      "categoria": "Pérdidas materiales",
+      "aplicacion": "Desgaste, pitting, corrosión, fuga de lubricante"
+    },
+    {
+      "n": 24,
+      "nombre": "Pérdida de información",
+      "categoria": "Información",
+      "aplicacion": "Monitoreo de condición, adquisición de datos"
+    },
+    {
+      "n": 25,
+      "nombre": "Pérdida de tiempo",
+      "categoria": "Tiempo de proceso",
+      "aplicacion": "Tiempos de ciclo, montaje, puesta a punto"
+    },
+    {
+      "n": 26,
+      "nombre": "Cantidad de sustancia / Materia",
+      "categoria": "Cantidad de material",
+      "aplicacion": "Consumibles, lubricantes, material de aporte"
+    },
+    {
+      "n": 27,
+      "nombre": "Confiabilidad",
+      "categoria": "Confiabilidad",
+      "aplicacion": "FMEA, diseño a prueba de fallas"
+    },
+    {
+      "n": 28,
+      "nombre": "Precisión de medición",
+      "categoria": "Metrología",
+      "aplicacion": "Calibración, incertidumbre de medición, EMA"
+    },
+    {
+      "n": 29,
+      "nombre": "Precisión de fabricación",
+      "categoria": "Precisión de fabricación",
+      "aplicacion": "GD&T, tolerancias de mecanizado, calidad AGMA"
+    },
+    {
+      "n": 30,
+      "nombre": "Efectos dañinos sobre el objeto",
+      "categoria": "Efectos dañinos",
+      "aplicacion": "Vibración, ruido, fatiga, efectos secundarios"
+    },
+    {
+      "n": 31,
+      "nombre": "Efectos secundarios dañinos",
+      "categoria": "Efectos dañinos",
+      "aplicacion": "Vibración, ruido, fatiga, efectos secundarios"
+    },
+    {
+      "n": 32,
+      "nombre": "Facilidad de fabricación",
+      "categoria": "Fabricabilidad",
+      "aplicacion": "DFM, procesos de mecanizado y fundición"
+    },
+    {
+      "n": 33,
+      "nombre": "Facilidad de operación",
+      "categoria": "Operabilidad",
+      "aplicacion": "Ergonomía, interfaz hombre-máquina, didáctica"
+    },
+    {
+      "n": 34,
+      "nombre": "Facilidad de reparación",
+      "categoria": "Mantenibilidad",
+      "aplicacion": "Mantenimiento, desmontaje, MTTR"
+    },
+    {
+      "n": 35,
+      "nombre": "Adaptabilidad / Versatilidad",
+      "categoria": "Adaptabilidad",
+      "aplicacion": "Diseño modular, intercambiabilidad"
+    },
+    {
+      "n": 36,
+      "nombre": "Complejidad del dispositivo",
+      "categoria": "Complejidad",
+      "aplicacion": "Simplificación de sistemas y lazos de control"
+    },
+    {
+      "n": 37,
+      "nombre": "Complejidad de control",
+      "categoria": "Complejidad",
+      "aplicacion": "Simplificación de sistemas y lazos de control"
+    },
+    {
+      "n": 38,
+      "nombre": "Nivel de automatización",
+      "categoria": "Automatización",
+      "aplicacion": "Instrumentación automática, control"
+    },
+    {
+      "n": 39,
+      "nombre": "Productividad",
+      "categoria": "Productividad",
+      "aplicacion": "Capacidad, disponibilidad del equipo"
+    }
+  ]
+}

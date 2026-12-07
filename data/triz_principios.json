@@ -1,0 +1,418 @@
+{
+  "principios": [
+    {
+      "n": 1,
+      "nombre": "Segmentación",
+      "descripcion": "Dividir un objeto en partes independientes; hacerlo fácilmente desmontable; aumentar el grado de fragmentación.",
+      "ejemploMec": "Bastidor modular; carcasa partida en el plano de ejes para montaje; eje hueco segmentado.",
+      "sub": [
+        "División en partes independientes",
+        "Objeto desmontable",
+        "Aumentar el grado de fraccionamiento"
+      ]
+    },
+    {
+      "n": 2,
+      "nombre": "Extracción",
+      "descripcion": "Separar una parte o propiedad interferente del objeto; extraer únicamente la parte o propiedad necesaria.",
+      "ejemploMec": "Extraer la fuente de vibración a un soporte aislado; disipar calor mediante aletas sin alterar la pieza funcional.",
+      "sub": [
+        "Extraer la parte o propiedad dañina",
+        "Extraer solo la parte útil necesaria"
+      ]
+    },
+    {
+      "n": 3,
+      "nombre": "Calidad local",
+      "descripcion": "Pasar de una estructura homogénea a una heterogénea; que cada parte opere en su condición óptima y cumpla una función distinta.",
+      "ejemploMec": "Eje de sección variable según el diagrama de torque; nervaduras localizadas donde la carcasa presenta mayor deformación modal.",
+      "sub": [
+        "Transición homogéneo → heterogéneo",
+        "Cada parte con función distinta",
+        "Cada parte en condición óptima"
+      ]
+    },
+    {
+      "n": 4,
+      "nombre": "Asimetría",
+      "descripcion": "Si el objeto es simétrico, introducir asimetría; si ya es asimétrico, aumentar el grado de asimetría.",
+      "ejemploMec": "Rodamiento de rodillos cónicos para carga combinada; nervadura asimétrica para romper la simetría modal de una tapa.",
+      "sub": [
+        "Introducir asimetría",
+        "Aumentar la asimetría existente"
+      ]
+    },
+    {
+      "n": 5,
+      "nombre": "Combinación",
+      "descripcion": "Combinar en el espacio objetos o partes homogéneas; combinar en el tiempo operaciones contiguas.",
+      "ejemploMec": "Embrague-freno integrado; bomba de lubricación accionada por el propio eje de entrada.",
+      "sub": [
+        "Combinación espacial",
+        "Combinación temporal"
+      ]
+    },
+    {
+      "n": 6,
+      "nombre": "Universalidad",
+      "descripcion": "Hacer que una parte cumpla varias funciones y eliminar así otras partes.",
+      "ejemploMec": "Buje que actúa simultáneamente como sello y superficie de apoyo; tapa que sirve de brida de montaje.",
+      "sub": [
+        "Multifunción",
+        "Eliminar partes especializadas"
+      ]
+    },
+    {
+      "n": 7,
+      "nombre": "Anidamiento (Matrioshka)",
+      "descripcion": "Colocar un objeto dentro de otro; hacer pasar un objeto a través de la cavidad de otro.",
+      "ejemploMec": "Eje hueco con eje interior concéntrico; tren epicicloidal anidado; columna telescópica.",
+      "sub": [
+        "Objeto dentro de objeto",
+        "Paso a través de una cavidad"
+      ]
+    },
+    {
+      "n": 8,
+      "nombre": "Contrapeso",
+      "descripcion": "Compensar el peso o la fuerza del objeto uniéndolo a otro que aporte sustentación, o mediante fuerzas del medio.",
+      "ejemploMec": "Contrapesos de cigüeñal; masas de equilibrado en rotores; pluma de grúa contrapesada.",
+      "sub": [
+        "Compensación por otro objeto",
+        "Compensación por fuerzas del medio"
+      ]
+    },
+    {
+      "n": 9,
+      "nombre": "Acción previa de compensación",
+      "descripcion": "Si se prevé una acción perjudicial, contrarrestarla de antemano con una acción opuesta.",
+      "ejemploMec": "Precarga de rodamientos; pretensado de pernos críticos; compensación previa de la flexión del eje.",
+      "sub": [
+        "Contraccionar antes de que ocurra",
+        "Aplicar pre-esfuerzo opuesto"
+      ]
+    },
+    {
+      "n": 10,
+      "nombre": "Acción preliminar",
+      "descripcion": "Realizar de antemano el cambio requerido, total o parcialmente; preposicionar los objetos para actuar sin pérdida de tiempo.",
+      "ejemploMec": "Mecanizado con creces de acabado previstas; templado previo de superficies de desgaste; plantillas y utillajes de montaje.",
+      "sub": [
+        "Cambio favorable anticipado",
+        "Preposicionamiento"
+      ]
+    },
+    {
+      "n": 11,
+      "nombre": "Amortiguación previa",
+      "descripcion": "Compensar una confiabilidad relativamente baja con medidas de emergencia preparadas de antemano.",
+      "ejemploMec": "Válvula de alivio en circuito hidráulico; pasador fusible que cede antes que el tren de engranajes.",
+      "sub": [
+        "Medidas de emergencia anticipadas"
+      ]
+    },
+    {
+      "n": 12,
+      "nombre": "Equipotencialidad",
+      "descripcion": "Cambiar las condiciones de trabajo para evitar tener que elevar o descender el objeto.",
+      "ejemploMec": "Foso de mantenimiento a nivel de piso; bancada a altura de trabajo fija; transferencia sobre rodillos al mismo nivel.",
+      "sub": [
+        "Eliminar cambios de nivel"
+      ]
+    },
+    {
+      "n": 13,
+      "nombre": "Inversión",
+      "descripcion": "Invertir la acción empleada; hacer móvil lo fijo y fijo lo móvil; invertir el objeto.",
+      "ejemploMec": "Girar la pieza en lugar de la herramienta; husillo fijo con tuerca giratoria; ensayo modal con estructura libre en vez de empotrada.",
+      "sub": [
+        "Invertir la acción",
+        "Intercambiar móvil y fijo",
+        "Voltear el objeto"
+      ]
+    },
+    {
+      "n": 14,
+      "nombre": "Esfericidad — Curvatura",
+      "descripcion": "Sustituir partes rectilíneas por curvas o esféricas; emplear rodillos, bolas y espirales; pasar de movimiento lineal a rotativo.",
+      "ejemploMec": "Guías de bolas recirculantes; husillo de bolas; transición de leva lineal a leva espiral.",
+      "sub": [
+        "Superficies curvas o esféricas",
+        "Rodillos, bolas y espirales",
+        "Lineal → rotativo",
+        "Fuerza centrífuga"
+      ]
+    },
+    {
+      "n": 15,
+      "nombre": "Dinamismo",
+      "descripcion": "Hacer que las características del objeto o del proceso sean ajustables u óptimas en cada etapa; dividir el objeto en partes con movilidad relativa.",
+      "ejemploMec": "Acoplamiento flexible que admite desalineación; suspensión adaptativa; amortiguador sintonizable.",
+      "sub": [
+        "Características ajustables",
+        "Partes con movilidad relativa",
+        "Rígido → flexible"
+      ]
+    },
+    {
+      "n": 16,
+      "nombre": "Acción parcial o excesiva",
+      "descripcion": "Si resulta difícil obtener el 100 % del efecto deseado, aplicar algo más o algo menos del mismo.",
+      "ejemploMec": "Sobredimensionar el caudal de lubricante para garantizar película; pasada de desbaste con exceso controlado de material.",
+      "sub": [
+        "Ligeramente más",
+        "Ligeramente menos"
+      ]
+    },
+    {
+      "n": 17,
+      "nombre": "Transición a otra dimensión",
+      "descripcion": "Pasar de una a dos o tres dimensiones; disponer en capas; inclinar o reorientar el objeto; usar la cara opuesta.",
+      "ejemploMec": "Dentado helicoidal, que inclina la línea de contacto; distribución de componentes en varios planos; nervado en dos direcciones.",
+      "sub": [
+        "Pasar a 2D o 3D",
+        "Disposición multicapa",
+        "Inclinar o reorientar",
+        "Usar la cara opuesta"
+      ]
+    },
+    {
+      "n": 18,
+      "nombre": "Vibraciones mecánicas",
+      "descripcion": "Hacer oscilar el objeto; aumentar su frecuencia; aprovechar la resonancia; emplear ultrasonidos o piezoeléctricos.",
+      "ejemploMec": "Soldadura y limpieza por ultrasonido; alimentador vibratorio; excitación piezoeléctrica en ensayos dinámicos.",
+      "sub": [
+        "Inducir oscilación",
+        "Aumentar la frecuencia",
+        "Emplear la resonancia",
+        "Ultrasonidos y piezoeléctricos"
+      ]
+    },
+    {
+      "n": 19,
+      "nombre": "Acción periódica",
+      "descripcion": "Sustituir la acción continua por una periódica o pulsante; modificar la frecuencia; aprovechar las pausas.",
+      "ejemploMec": "Lubricación intermitente programada; avance por pasos en control numérico; frenado pulsante.",
+      "sub": [
+        "Continuo → pulsante",
+        "Modificar la frecuencia",
+        "Aprovechar las pausas"
+      ]
+    },
+    {
+      "n": 20,
+      "nombre": "Continuidad de la acción útil",
+      "descripcion": "Trabajar de forma continua y a plena carga; eliminar movimientos en vacío e intermitencias.",
+      "ejemploMec": "Transmisión continuamente variable; producción en línea sin paradas; retorno de carro con trabajo útil.",
+      "sub": [
+        "Trabajo continuo",
+        "Plena carga permanente",
+        "Eliminar marchas en vacío"
+      ]
+    },
+    {
+      "n": 21,
+      "nombre": "Apresuramiento",
+      "descripcion": "Ejecutar a muy alta velocidad las operaciones perjudiciales o peligrosas.",
+      "ejemploMec": "Mecanizado de alta velocidad para reducir el calor transmitido a la pieza; punzonado rápido para limitar la deformación.",
+      "sub": [
+        "Alta velocidad en operaciones dañinas"
+      ]
+    },
+    {
+      "n": 22,
+      "nombre": "Convertir el perjuicio en beneficio",
+      "descripcion": "Aprovechar factores dañinos para obtener un efecto útil; combinar dos perjuicios que se anulen; amplificar el daño hasta que deje de serlo.",
+      "ejemploMec": "Soldadura por fricción, que aprovecha el calor parásito; uso de la vibración residual para dosificar polvo.",
+      "sub": [
+        "Aprovechar el factor dañino",
+        "Combinar factores dañinos",
+        "Amplificar hasta neutralizar"
+      ]
+    },
+    {
+      "n": 23,
+      "nombre": "Retroalimentación",
+      "descripcion": "Introducir retroalimentación; si ya existe, modificar su magnitud o su influencia.",
+      "ejemploMec": "Control de par por galga extensométrica; servoválvula con realimentación de presión; lazo cerrado de posición.",
+      "sub": [
+        "Introducir realimentación",
+        "Modificar magnitud o influencia"
+      ]
+    },
+    {
+      "n": 24,
+      "nombre": "Mediación",
+      "descripcion": "Emplear un objeto intermediario para transmitir la acción; unir temporalmente el objeto a otro fácilmente separable.",
+      "ejemploMec": "Acoplamiento elástico entre motor y reductor; casquillo cónico de fijación; adaptador de brida intercambiable.",
+      "sub": [
+        "Objeto intermediario",
+        "Unión temporal removible"
+      ]
+    },
+    {
+      "n": 25,
+      "nombre": "Auto-servicio",
+      "descripcion": "Hacer que el objeto se sirva y se repare a sí mismo; aprovechar recursos y residuos disponibles.",
+      "ejemploMec": "Rodamiento con lubricación permanente; canal que reconduce el aceite drenado; autoafilado por desgaste dirigido.",
+      "sub": [
+        "Auto-servicio",
+        "Auto-reparación",
+        "Aprovechar residuos"
+      ]
+    },
+    {
+      "n": 26,
+      "nombre": "Copiado",
+      "descripcion": "Emplear copias, modelos o imágenes en lugar del objeto real, más simples y económicos.",
+      "ejemploMec": "Modelo de elementos finitos que sustituye ensayos destructivos; gemelo digital de la transmisión; fotogrametría de inspección.",
+      "sub": [
+        "Copia o modelo simplificado",
+        "Sustituir el objeto por su imagen",
+        "Cambio de banda espectral"
+      ]
+    },
+    {
+      "n": 27,
+      "nombre": "Objeto desechable barato",
+      "descripcion": "Sustituir un objeto costoso por varios objetos económicos, renunciando a algunas propiedades.",
+      "ejemploMec": "Insertos de corte intercambiables; juntas de un solo uso; pasadores de cizallamiento sacrificiales.",
+      "sub": [
+        "Copia económica",
+        "Sacrificar durabilidad por costo"
+      ]
+    },
+    {
+      "n": 28,
+      "nombre": "Sustitución del sistema mecánico",
+      "descripcion": "Reemplazar un sistema mecánico por uno óptico, acústico, térmico o electromagnético.",
+      "ejemploMec": "Encoder óptico en lugar de final de carrera mecánico; freno por corrientes de Foucault; actuador piezoeléctrico.",
+      "sub": [
+        "Sistema óptico, acústico o térmico",
+        "Campos eléctricos y magnéticos",
+        "Campos variables con partículas activas"
+      ]
+    },
+    {
+      "n": 29,
+      "nombre": "Sistemas neumáticos e hidráulicos",
+      "descripcion": "Sustituir partes sólidas del objeto por gas o líquido.",
+      "ejemploMec": "Cojinete de aire; transmisión hidrostática; amortiguador de gas; apriete hidráulico de manguitos cónicos.",
+      "sub": [
+        "Gas en lugar de sólido",
+        "Líquido en lugar de sólido"
+      ]
+    },
+    {
+      "n": 30,
+      "nombre": "Membranas flexibles y películas delgadas",
+      "descripcion": "Sustituir construcciones convencionales por membranas o películas; aislar el objeto del medio con una película.",
+      "ejemploMec": "Retén de labio flexible; actuador de membrana; recubrimiento delgado de bajo coeficiente de fricción.",
+      "sub": [
+        "Membrana flexible",
+        "Película de aislamiento"
+      ]
+    },
+    {
+      "n": 31,
+      "nombre": "Materiales porosos",
+      "descripcion": "Hacer poroso el objeto o incorporar elementos porosos; rellenar los poros con una sustancia útil.",
+      "ejemploMec": "Cojinete sinterizado autolubricante; estructura celular que amortigua vibración; filtro metálico poroso.",
+      "sub": [
+        "Hacer poroso el objeto",
+        "Rellenar los poros con sustancia útil"
+      ]
+    },
+    {
+      "n": 32,
+      "nombre": "Cambio de color",
+      "descripcion": "Modificar el color o la transparencia del objeto o de su entorno; emplear aditivos y trazadores.",
+      "ejemploMec": "Pintura termocrómica indicadora de sobrecalentamiento; líquidos penetrantes coloreados para detección de fisuras.",
+      "sub": [
+        "Cambio de color",
+        "Cambio de transparencia",
+        "Trazadores luminiscentes"
+      ]
+    },
+    {
+      "n": 33,
+      "nombre": "Homogeneidad",
+      "descripcion": "Fabricar los objetos que interactúan con el objeto dado a partir del mismo material o de uno afín.",
+      "ejemploMec": "Buje y eje de materiales galvánicamente compatibles; junta del mismo polímero que la tubería.",
+      "sub": [
+        "Mismo material entre elementos en contacto"
+      ]
+    },
+    {
+      "n": 34,
+      "nombre": "Eliminación y recuperación",
+      "descripcion": "Hacer que las partes que ya cumplieron su función desaparezcan o se transformen durante la operación.",
+      "ejemploMec": "Mandril de cera perdida; soportes de sacrificio en fabricación aditiva; lubricante que se consume por completo.",
+      "sub": [
+        "Desaparición tras cumplir la función",
+        "Transformación directa durante la operación"
+      ]
+    },
+    {
+      "n": 35,
+      "nombre": "Transformación de parámetros",
+      "descripcion": "Modificar el estado físico o químico, la concentración, la consistencia, la flexibilidad o la temperatura del objeto.",
+      "ejemploMec": "Temple superficial localizado; nitruración de flancos de diente; variación controlada de la viscosidad del lubricante.",
+      "sub": [
+        "Estado físico o químico",
+        "Concentración o consistencia",
+        "Grado de flexibilidad",
+        "Temperatura"
+      ]
+    },
+    {
+      "n": 36,
+      "nombre": "Transición de fase",
+      "descripcion": "Aprovechar los fenómenos asociados al cambio de fase: variación de volumen, absorción o desprendimiento de calor.",
+      "ejemploMec": "Actuador de aleación con memoria de forma; montaje por contracción criogénica; disipador de cambio de fase.",
+      "sub": [
+        "Aprovechar variaciones de volumen",
+        "Aprovechar el calor latente"
+      ]
+    },
+    {
+      "n": 37,
+      "nombre": "Expansión térmica",
+      "descripcion": "Emplear la dilatación o contracción térmica de los materiales; combinar materiales de coeficientes distintos.",
+      "ejemploMec": "Ajuste por interferencia mediante calentamiento del cubo; bimetálico termostático; pretensado por diferencial térmico.",
+      "sub": [
+        "Dilatación y contracción",
+        "Coeficientes de expansión distintos"
+      ]
+    },
+    {
+      "n": 38,
+      "nombre": "Oxidantes fuertes",
+      "descripcion": "Sustituir el aire por aire enriquecido u oxígeno puro; emplear radiación ionizante u ozono.",
+      "ejemploMec": "Tratamiento superficial con plasma de oxígeno; pasivación acelerada de aceros inoxidables.",
+      "sub": [
+        "Aire enriquecido u oxígeno",
+        "Radiación ionizante y ozono"
+      ]
+    },
+    {
+      "n": 39,
+      "nombre": "Atmósfera inerte",
+      "descripcion": "Sustituir el medio habitual por uno inerte o realizar el proceso en vacío.",
+      "ejemploMec": "Soldadura bajo atmósfera de argón; sinterizado en horno de vacío; tratamiento térmico en nitrógeno.",
+      "sub": [
+        "Atmósfera inerte",
+        "Proceso en vacío"
+      ]
+    },
+    {
+      "n": 40,
+      "nombre": "Materiales compuestos",
+      "descripcion": "Sustituir materiales homogéneos por materiales compuestos o híbridos.",
+      "ejemploMec": "Carcasa híbrida metal-polímero para amortiguamiento; rueda dentada con corona de poliamida sobre núcleo de acero.",
+      "sub": [
+        "Homogéneo → compuesto"
+      ]
+    }
+  ]
+}
