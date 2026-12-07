@@ -25,6 +25,7 @@ BLOCKS: list[tuple[str, str, bool]] = [
     ("data-principios", "triz_principios.json", False),
     ("data-matriz", "triz_matriz.json", False),
     ("data-ejemplos", "triz_ejemplos_casos.json", True),
+    ("data-catalogo", "triz_1600_ejemplos.json", False),
 ]
 
 
