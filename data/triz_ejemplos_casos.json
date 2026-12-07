@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo": "Ejemplos de aplicación TRIZ en diseño mecánico",
-    "version": "1.0",
+    "version": "1.1",
     "fecha": "2026-09-16",
     "descripcion": "Bloque de datos independiente del motor de la matriz. Cada ejemplo enlaza una contradicción técnica real con los principios inventivos que la matriz de Altshuller devuelve, y traduce cada principio a una acción concreta de diseño. Editable sin tocar la lógica de la aplicación.",
     "esquema": {
@@ -13,9 +13,10 @@
       "contradiccion": "enunciado explícito de la contradicción técnica",
       "mejora": "número de parámetro TRIZ que se desea mejorar (1-39)",
       "empeora": "número de parámetro TRIZ que se deteriora (1-39)",
-      "principios": "lista de objetos {n, accion} donde n es el principio inventivo (1-40) y accion su traducción al caso",
+      "principios": "lista de objetos {n, accion, enMatriz} donde n es el principio inventivo (1-40), accion su traducción al caso y enMatriz indica si n aparece directamente en la celda mejora-empeora de la matriz",
       "resultado": "solución de diseño resultante",
-      "notas": "advertencias, verificaciones o normas aplicables"
+      "notas": "advertencias, verificaciones o normas aplicables",
+      "dominioN": "índice del dominio canónico en el catálogo 40×40 (1-40)"
     }
   },
   "ejemplos": [
@@ -23,6 +24,7 @@
       "id": 1,
       "titulo": "Aligerar un eje de transmisión sin perder resistencia",
       "dominio": "Ejes y árboles",
+      "dominioN": 3,
       "nivel": "básico",
       "contexto": "Un eje intermedio de una caja reductora resulta excesivamente pesado, lo que incrementa la inercia rotacional y desplaza las velocidades críticas hacia el rango operativo. La reducción directa de diámetro compromete la resistencia a torsión y flexión.",
       "contradiccion": "Reducir la masa del eje deteriora su capacidad resistente.",
@@ -31,19 +33,23 @@
       "principios": [
         {
           "n": 1,
-          "accion": "Ejecutar el eje hueco: la masa se retira del núcleo, donde la contribución al momento polar de inercia es mínima."
+          "accion": "Ejecutar el eje hueco: la masa se retira del núcleo, donde la contribución al momento polar de inercia es mínima.",
+          "enMatriz": false
         },
         {
           "n": 8,
-          "accion": "Redistribuir la masa restante hacia las zonas de mayor solicitación mediante escalonamientos calculados."
+          "accion": "Redistribuir la masa restante hacia las zonas de mayor solicitación mediante escalonamientos calculados.",
+          "enMatriz": false
         },
         {
           "n": 40,
-          "accion": "Evaluar un eje híbrido con núcleo de aleación ligera y camisa de acero en las zonas de asiento de rodamientos."
+          "accion": "Evaluar un eje híbrido con núcleo de aleación ligera y camisa de acero en las zonas de asiento de rodamientos.",
+          "enMatriz": true
         },
         {
           "n": 15,
-          "accion": "Variar la sección transversal a lo largo del eje siguiendo el diagrama de momento torsor real, en lugar de mantener un diámetro constante."
+          "accion": "Variar la sección transversal a lo largo del eje siguiendo el diagrama de momento torsor real, en lugar de mantener un diámetro constante.",
+          "enMatriz": false
         }
       ],
       "resultado": "Eje hueco de sección variable con escalonamientos en los apoyos, que conserva más del 90 % de la rigidez torsional con una reducción de masa significativa.",
@@ -53,6 +59,7 @@
       "id": 2,
       "titulo": "Aumentar la potencia transmitida sin agrandar la carcasa",
       "dominio": "Cajas reductoras",
+      "dominioN": 8,
       "nivel": "intermedio",
       "contexto": "Se requiere elevar la potencia de una transmisión existente conservando la envolvente de montaje, ya que la bancada y las interfaces de acoplamiento no pueden modificarse.",
       "contradiccion": "Elevar la potencia exige mayor tamaño de los elementos rodantes y dentados, lo que incrementa el volumen de la unidad.",
@@ -61,19 +68,23 @@
       "principios": [
         {
           "n": 35,
-          "accion": "Modificar el estado del material: nitrurar o cementar los flancos de diente para elevar la tensión de contacto admisible sin variar la geometría."
+          "accion": "Modificar el estado del material: nitrurar o cementar los flancos de diente para elevar la tensión de contacto admisible sin variar la geometría.",
+          "enMatriz": true
         },
         {
           "n": 6,
-          "accion": "Integrar funciones en la carcasa, eliminando piezas auxiliares que ocupan volumen interno."
+          "accion": "Integrar funciones en la carcasa, eliminando piezas auxiliares que ocupan volumen interno.",
+          "enMatriz": true
         },
         {
           "n": 13,
-          "accion": "Invertir la disposición del tren: pasar de ejes paralelos escalonados a una configuración epicicloidal que concentra el par en un volumen menor."
+          "accion": "Invertir la disposición del tren: pasar de ejes paralelos escalonados a una configuración epicicloidal que concentra el par en un volumen menor.",
+          "enMatriz": false
         },
         {
           "n": 18,
-          "accion": "Emplear una geometría que distribuya el engrane de forma continua, como el dentado helicoidal, aumentando el grado de recubrimiento."
+          "accion": "Emplear una geometría que distribuya el engrane de forma continua, como el dentado helicoidal, aumentando el grado de recubrimiento.",
+          "enMatriz": false
         }
       ],
       "resultado": "Tren con dentado helicoidal de flancos endurecidos y carcasa con funciones integradas, capaz de transmitir mayor potencia en la misma envolvente.",
@@ -83,6 +94,7 @@
       "id": 3,
       "titulo": "Estabilizar dinámicamente una carcasa sin incrementar su peso",
       "dominio": "Carcasas y estructuras",
+      "dominioN": 8,
       "nivel": "avanzado",
       "contexto": "Una carcasa de fundición presenta modos propios próximos a las frecuencias de excitación del tren de engranajes. El engrosamiento uniforme de paredes desplaza los modos, pero penaliza la masa y el costo de material.",
       "contradiccion": "Mejorar la estabilidad dinámica exige mayor rigidez, lo que tradicionalmente se obtiene aumentando el espesor y, con ello, la masa.",
@@ -91,19 +103,23 @@
       "principios": [
         {
           "n": 3,
-          "accion": "Aplicar calidad local: nervar únicamente las zonas de mayor amplitud modal identificadas en el análisis de formas modales, dejando el resto en espesor mínimo."
+          "accion": "Aplicar calidad local: nervar únicamente las zonas de mayor amplitud modal identificadas en el análisis de formas modales, dejando el resto en espesor mínimo.",
+          "enMatriz": false
         },
         {
           "n": 17,
-          "accion": "Disponer las nervaduras en dos direcciones y en planos distintos, elevando la rigidez sin engrosar la pared base."
+          "accion": "Disponer las nervaduras en dos direcciones y en planos distintos, elevando la rigidez sin engrosar la pared base.",
+          "enMatriz": false
         },
         {
           "n": 4,
-          "accion": "Romper la simetría de las tapas para separar modos degenerados que aparecen agrupados en estructuras simétricas."
+          "accion": "Romper la simetría de las tapas para separar modos degenerados que aparecen agrupados en estructuras simétricas.",
+          "enMatriz": false
         },
         {
           "n": 40,
-          "accion": "Incorporar una capa de material amortiguante restringido en las superficies planas de mayor respuesta."
+          "accion": "Incorporar una capa de material amortiguante restringido en las superficies planas de mayor respuesta.",
+          "enMatriz": false
         }
       ],
       "resultado": "Carcasa nervada selectivamente, con rigidez específica superior y modos propios desplazados fuera de la banda de excitación, sin incremento neto de masa.",
@@ -113,6 +129,7 @@
       "id": 4,
       "titulo": "Elevar la velocidad de giro sin acelerar el desgaste",
       "dominio": "Rodamientos y apoyos",
+      "dominioN": 4,
       "nivel": "intermedio",
       "contexto": "Un eje de entrada debe operar a mayor régimen para aumentar la potencia específica, pero el incremento de velocidad eleva la temperatura del rodamiento y acelera la degradación del lubricante.",
       "contradiccion": "Aumentar la velocidad deteriora la vida útil por efectos térmicos y tribológicos.",
@@ -121,19 +138,23 @@
       "principios": [
         {
           "n": 1,
-          "accion": "Fraccionar la película lubricante mediante ranurado dirigido que renueva el fluido en la zona de contacto."
+          "accion": "Fraccionar la película lubricante mediante ranurado dirigido que renueva el fluido en la zona de contacto.",
+          "enMatriz": true
         },
         {
           "n": 28,
-          "accion": "Sustituir el apoyo mecánico convencional por un cojinete de película de aire o magnético en los regímenes más altos."
+          "accion": "Sustituir el apoyo mecánico convencional por un cojinete de película de aire o magnético en los regímenes más altos.",
+          "enMatriz": true
         },
         {
           "n": 35,
-          "accion": "Ajustar la viscosidad y los aditivos del lubricante a la nueva condición térmica en lugar de mantener la especificación original."
+          "accion": "Ajustar la viscosidad y los aditivos del lubricante a la nueva condición térmica en lugar de mantener la especificación original.",
+          "enMatriz": true
         },
         {
           "n": 23,
-          "accion": "Introducir realimentación térmica: monitorizar la temperatura del alojamiento y modular el caudal de lubricante."
+          "accion": "Introducir realimentación térmica: monitorizar la temperatura del alojamiento y modular el caudal de lubricante.",
+          "enMatriz": true
         }
       ],
       "resultado": "Apoyo con lubricación forzada y control térmico realimentado, que sostiene el nuevo régimen sin reducir la vida nominal calculada.",
@@ -143,6 +164,7 @@
       "id": 5,
       "titulo": "Mejorar la precisión de fabricación sin encarecer el proceso",
       "dominio": "Fabricación y tolerancias",
+      "dominioN": 29,
       "nivel": "básico",
       "contexto": "La distancia entre centros de los alojamientos de rodamientos exige una tolerancia estrecha para garantizar el engrane correcto, pero el mecanizado de precisión en la carcasa completa resulta costoso.",
       "contradiccion": "Elevar la precisión dimensional complica y encarece la fabricación.",
@@ -151,19 +173,23 @@
       "principios": [
         {
           "n": 1,
-          "accion": "Segmentar el problema: mecanizar con tolerancia estrecha únicamente los alojamientos, dejando el resto de la carcasa en tolerancia de fundición."
+          "accion": "Segmentar el problema: mecanizar con tolerancia estrecha únicamente los alojamientos, dejando el resto de la carcasa en tolerancia de fundición.",
+          "enMatriz": false
         },
         {
           "n": 10,
-          "accion": "Prever creces de acabado y utillaje de referencia que fije de una sola vez ambos centros en el mismo amarre."
+          "accion": "Prever creces de acabado y utillaje de referencia que fije de una sola vez ambos centros en el mismo amarre.",
+          "enMatriz": false
         },
         {
           "n": 24,
-          "accion": "Emplear casquillos intermediarios rectificados que absorban la desviación del alojamiento en bruto."
+          "accion": "Emplear casquillos intermediarios rectificados que absorban la desviación del alojamiento en bruto.",
+          "enMatriz": false
         },
         {
           "n": 26,
-          "accion": "Verificar mediante modelo o plantilla de control en lugar de metrología completa de cada unidad."
+          "accion": "Verificar mediante modelo o plantilla de control en lugar de metrología completa de cada unidad.",
+          "enMatriz": false
         }
       ],
       "resultado": "Mecanizado localizado en un único amarre con casquillos correctores, que alcanza la tolerancia requerida sin elevar el costo global.",
@@ -173,6 +199,7 @@
       "id": 6,
       "titulo": "Prolongar la vida del conjunto sin aumentar su tamaño",
       "dominio": "Durabilidad",
+      "dominioN": 1,
       "nivel": "intermedio",
       "contexto": "Se busca extender el intervalo entre mantenimientos de una transmisión sin modificar el envolvente ni la disposición de los apoyos.",
       "contradiccion": "Aumentar la duración de servicio suele exigir componentes de mayor tamaño.",
@@ -181,19 +208,23 @@
       "principios": [
         {
           "n": 6,
-          "accion": "Diseño hueco: alojar el lubricante y los conductos dentro de volúmenes ya existentes en lugar de añadir depósitos externos."
+          "accion": "Diseño hueco: alojar el lubricante y los conductos dentro de volúmenes ya existentes en lugar de añadir depósitos externos.",
+          "enMatriz": false
         },
         {
           "n": 35,
-          "accion": "Endurecer superficialmente las zonas de contacto, elevando la vida sin variar dimensiones nominales."
+          "accion": "Endurecer superficialmente las zonas de contacto, elevando la vida sin variar dimensiones nominales.",
+          "enMatriz": false
         },
         {
           "n": 4,
-          "accion": "Introducir asimetría en la distribución de carga entre apoyos para equilibrar el desgaste."
+          "accion": "Introducir asimetría en la distribución de carga entre apoyos para equilibrar el desgaste.",
+          "enMatriz": false
         },
         {
           "n": 29,
-          "accion": "Sustituir componentes sólidos de amortiguación por elementos neumáticos o hidráulicos de menor volumen."
+          "accion": "Sustituir componentes sólidos de amortiguación por elementos neumáticos o hidráulicos de menor volumen.",
+          "enMatriz": false
         }
       ],
       "resultado": "Conjunto con tratamiento superficial y circuitos de lubricación integrados en la geometría existente.",
@@ -203,6 +234,7 @@
       "id": 7,
       "titulo": "Reducir pérdidas energéticas sin complicar el mecanismo",
       "dominio": "Eficiencia de transmisiones",
+      "dominioN": 21,
       "nivel": "intermedio",
       "contexto": "El rendimiento de una transmisión resulta inferior al esperado por pérdidas de fricción en engrane y apoyos. Las soluciones activas de reducción de pérdidas añaden componentes y lazos de control.",
       "contradiccion": "Disminuir la pérdida de energía tiende a incrementar la complejidad del dispositivo.",
@@ -211,19 +243,23 @@
       "principios": [
         {
           "n": 2,
-          "accion": "Extraer la fuente de pérdida en lugar de compensarla: reducir el batido de aceite ajustando el nivel y añadiendo deflectores pasivos."
+          "accion": "Extraer la fuente de pérdida en lugar de compensarla: reducir el batido de aceite ajustando el nivel y añadiendo deflectores pasivos.",
+          "enMatriz": true
         },
         {
           "n": 35,
-          "accion": "Cambiar la consistencia del lubricante hacia una viscosidad menor compatible con la carga, reduciendo pérdidas por cizalladura."
+          "accion": "Cambiar la consistencia del lubricante hacia una viscosidad menor compatible con la carga, reduciendo pérdidas por cizalladura.",
+          "enMatriz": false
         },
         {
           "n": 10,
-          "accion": "Aplicar acabado superficial superior en los flancos antes del servicio, reduciendo el rodaje y el coeficiente de fricción inicial."
+          "accion": "Aplicar acabado superficial superior en los flancos antes del servicio, reduciendo el rodaje y el coeficiente de fricción inicial.",
+          "enMatriz": false
         },
         {
           "n": 25,
-          "accion": "Aprovechar el propio giro del eje para bombear el lubricante, eliminando la bomba auxiliar."
+          "accion": "Aprovechar el propio giro del eje para bombear el lubricante, eliminando la bomba auxiliar.",
+          "enMatriz": false
         }
       ],
       "resultado": "Circuito de lubricación pasivo con deflectores y flancos pulidos, que eleva el rendimiento sin incorporar componentes activos.",
@@ -233,6 +269,7 @@
       "id": 8,
       "titulo": "Adoptar dentado helicoidal aceptando la aparición de empuje axial",
       "dominio": "Engranajes",
+      "dominioN": 1,
       "nivel": "avanzado",
       "contexto": "La sustitución de dentado recto por helicoidal mejora la continuidad del engrane y reduce la excitación dinámica, pero introduce una componente axial de fuerza que el diseño original de apoyos no contempla.",
       "contradiccion": "Mejorar la estabilidad dinámica del engrane genera una fuerza axial perjudicial sobre ejes y rodamientos.",
@@ -241,19 +278,23 @@
       "principios": [
         {
           "n": 4,
-          "accion": "Emplear rodamientos de rodillos cónicos en disposición opuesta, capaces de absorber la carga axial resultante."
+          "accion": "Emplear rodamientos de rodillos cónicos en disposición opuesta, capaces de absorber la carga axial resultante.",
+          "enMatriz": false
         },
         {
           "n": 8,
-          "accion": "Compensar el empuje mediante una segunda hélice de sentido contrario, configuración doble helicoidal o de espiga."
+          "accion": "Compensar el empuje mediante una segunda hélice de sentido contrario, configuración doble helicoidal o de espiga.",
+          "enMatriz": false
         },
         {
           "n": 22,
-          "accion": "Aprovechar el empuje axial como precarga útil sobre los apoyos en lugar de combatirlo íntegramente."
+          "accion": "Aprovechar el empuje axial como precarga útil sobre los apoyos en lugar de combatirlo íntegramente.",
+          "enMatriz": false
         },
         {
           "n": 35,
-          "accion": "Ajustar el ángulo de hélice como parámetro de diseño, buscando el compromiso entre recubrimiento y magnitud del empuje."
+          "accion": "Ajustar el ángulo de hélice como parámetro de diseño, buscando el compromiso entre recubrimiento y magnitud del empuje.",
+          "enMatriz": true
         }
       ],
       "resultado": "Configuración de espiga o disposición de rodamientos cónicos opuestos, que conserva la ventaja dinámica del helicoidal anulando o aprovechando la carga axial.",
@@ -263,6 +304,7 @@
       "id": 9,
       "titulo": "Simplificar el mantenimiento sin comprometer la confiabilidad",
       "dominio": "Mantenibilidad",
+      "dominioN": 38,
       "nivel": "básico",
       "contexto": "El desmontaje de la unidad para inspección exige retirar el conjunto completo de la bancada, lo que desalienta el mantenimiento preventivo y eleva el tiempo de intervención.",
       "contradiccion": "Facilitar la reparación mediante juntas y accesos adicionales puede reducir la rigidez y la estanqueidad del conjunto.",
@@ -271,19 +313,23 @@
       "principios": [
         {
           "n": 1,
-          "accion": "Partir la carcasa por el plano que contiene los ejes, permitiendo el acceso sin desmontar la bancada."
+          "accion": "Partir la carcasa por el plano que contiene los ejes, permitiendo el acceso sin desmontar la bancada.",
+          "enMatriz": true
         },
         {
           "n": 26,
-          "accion": "Incorporar mirillas o puntos de inspección que permitan diagnosticar sin abrir el conjunto."
+          "accion": "Incorporar mirillas o puntos de inspección que permitan diagnosticar sin abrir el conjunto.",
+          "enMatriz": false
         },
         {
           "n": 23,
-          "accion": "Instalar sensores permanentes de temperatura y vibración que informen del estado sin intervención física."
+          "accion": "Instalar sensores permanentes de temperatura y vibración que informen del estado sin intervención física.",
+          "enMatriz": false
         },
         {
           "n": 27,
-          "accion": "Emplear juntas y sellos económicos de reemplazo sistemático en cada apertura."
+          "accion": "Emplear juntas y sellos económicos de reemplazo sistemático en cada apertura.",
+          "enMatriz": false
         }
       ],
       "resultado": "Carcasa partida con puntos de inspección instrumentados, que reduce el tiempo de intervención manteniendo la estanqueidad mediante sellos de reemplazo programado.",
@@ -293,6 +339,7 @@
       "id": 10,
       "titulo": "Elevar la productividad del equipo sin sacrificar la precisión",
       "dominio": "Procesos y máquinas",
+      "dominioN": 29,
       "nivel": "intermedio",
       "contexto": "Aumentar la cadencia de trabajo de una máquina incrementa las solicitaciones dinámicas y degrada la exactitud de posicionamiento.",
       "contradiccion": "Mejorar la productividad deteriora la precisión de fabricación alcanzable.",
@@ -301,19 +348,23 @@
       "principios": [
         {
           "n": 18,
-          "accion": "Analizar y evitar la excitación de modos propios de la estructura en las nuevas frecuencias de trabajo."
+          "accion": "Analizar y evitar la excitación de modos propios de la estructura en las nuevas frecuencias de trabajo.",
+          "enMatriz": true
         },
         {
           "n": 10,
-          "accion": "Preposicionar la pieza y el utillaje para eliminar tiempos muertos sin acelerar la etapa crítica de precisión."
+          "accion": "Preposicionar la pieza y el utillaje para eliminar tiempos muertos sin acelerar la etapa crítica de precisión.",
+          "enMatriz": true
         },
         {
           "n": 32,
-          "accion": "Incorporar indicadores visuales de estado que permitan detectar desviaciones antes de que afecten al lote."
+          "accion": "Incorporar indicadores visuales de estado que permitan detectar desviaciones antes de que afecten al lote.",
+          "enMatriz": true
         },
         {
           "n": 1,
-          "accion": "Segmentar el ciclo: acelerar las etapas no críticas y conservar la velocidad nominal en las operaciones de acabado."
+          "accion": "Segmentar el ciclo: acelerar las etapas no críticas y conservar la velocidad nominal en las operaciones de acabado.",
+          "enMatriz": true
         }
       ],
       "resultado": "Ciclo segmentado con preposicionamiento, que eleva la cadencia global conservando la precisión de las operaciones críticas.",
@@ -323,6 +374,7 @@
       "id": 11,
       "titulo": "Compactar el volumen del conjunto sin perder resistencia",
       "dominio": "Diseño compacto",
+      "dominioN": 1,
       "nivel": "intermedio",
       "contexto": "El espacio disponible de montaje obliga a reducir el envolvente de la unidad, pero la disminución de secciones compromete la capacidad estructural.",
       "contradiccion": "Reducir el volumen del objeto en movimiento deteriora su resistencia.",
@@ -331,19 +383,23 @@
       "principios": [
         {
           "n": 7,
-          "accion": "Anidar componentes: alojar el tren planetario dentro del propio buje de salida."
+          "accion": "Anidar componentes: alojar el tren planetario dentro del propio buje de salida.",
+          "enMatriz": true
         },
         {
           "n": 17,
-          "accion": "Aprovechar la tercera dimensión, distribuyendo etapas en planos superpuestos en lugar de en línea."
+          "accion": "Aprovechar la tercera dimensión, distribuyendo etapas en planos superpuestos en lugar de en línea.",
+          "enMatriz": false
         },
         {
           "n": 14,
-          "accion": "Sustituir aristas y transiciones rectas por geometrías curvas que reducen la concentración de tensiones."
+          "accion": "Sustituir aristas y transiciones rectas por geometrías curvas que reducen la concentración de tensiones.",
+          "enMatriz": true
         },
         {
           "n": 15,
-          "accion": "Emplear secciones variables optimizadas según el mapa de tensiones en lugar de secciones constantes conservadoras."
+          "accion": "Emplear secciones variables optimizadas según el mapa de tensiones en lugar de secciones constantes conservadoras.",
+          "enMatriz": true
         }
       ],
       "resultado": "Configuración anidada en planos superpuestos con transiciones curvas optimizadas, que reduce el envolvente manteniendo los factores de seguridad.",
@@ -353,6 +409,7 @@
       "id": 12,
       "titulo": "Aumentar la resistencia del diente sin incrementar el módulo",
       "dominio": "Engranajes",
+      "dominioN": 1,
       "nivel": "avanzado",
       "contexto": "El diente resulta insuficiente frente a la tensión de flexión calculada. Elevar el módulo resolvería el problema, pero incrementa el diámetro primitivo, la masa y la distancia entre centros ya fijada.",
       "contradiccion": "Mejorar la resistencia del diente exige mayor módulo, lo que incrementa el peso y altera la geometría de montaje.",
@@ -361,19 +418,23 @@
       "principios": [
         {
           "n": 1,
-          "accion": "Aumentar el número de dientes en contacto simultáneo mediante mayor ancho de cara o grado de recubrimiento."
+          "accion": "Aumentar el número de dientes en contacto simultáneo mediante mayor ancho de cara o grado de recubrimiento.",
+          "enMatriz": true
         },
         {
           "n": 8,
-          "accion": "Corregir el perfil mediante desplazamiento de herramienta, engrosando la base del diente sin variar el módulo."
+          "accion": "Corregir el perfil mediante desplazamiento de herramienta, engrosando la base del diente sin variar el módulo.",
+          "enMatriz": true
         },
         {
           "n": 40,
-          "accion": "Emplear un material de mayor resistencia específica o un tratamiento superficial que eleve el límite de fatiga a flexión."
+          "accion": "Emplear un material de mayor resistencia específica o un tratamiento superficial que eleve el límite de fatiga a flexión.",
+          "enMatriz": true
         },
         {
           "n": 15,
-          "accion": "Aplicar modificación de perfil en punta y raíz para suavizar la transición de carga a lo largo del engrane."
+          "accion": "Aplicar modificación de perfil en punta y raíz para suavizar la transición de carga a lo largo del engrane.",
+          "enMatriz": true
         }
       ],
       "resultado": "Dentado con corrección de perfil y tratamiento superficial, que satisface el criterio de resistencia a flexión conservando módulo y distancia entre centros.",

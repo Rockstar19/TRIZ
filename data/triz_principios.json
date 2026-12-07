@@ -64,7 +64,7 @@
     },
     {
       "n": 7,
-      "nombre": "Anidamiento (Matrioshka)",
+      "nombre": "Anidamiento",
       "descripcion": "Colocar un objeto dentro de otro; hacer pasar un objeto a través de la cavidad de otro.",
       "ejemploMec": "Eje hueco con eje interior concéntrico; tren epicicloidal anidado; columna telescópica.",
       "sub": [
@@ -133,7 +133,7 @@
     },
     {
       "n": 14,
-      "nombre": "Esfericidad — Curvatura",
+      "nombre": "Esfericidad y curvatura",
       "descripcion": "Sustituir partes rectilíneas por curvas o esféricas; emplear rodillos, bolas y espirales; pasar de movimiento lineal a rotativo.",
       "ejemploMec": "Guías de bolas recirculantes; husillo de bolas; transición de leva lineal a leva espiral.",
       "sub": [

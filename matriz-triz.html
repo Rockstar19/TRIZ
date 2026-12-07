@@ -51,8 +51,6 @@ header{
   background:linear-gradient(135deg,var(--accent) 0%,var(--accent-2) 100%);
   color:#fff; padding:22px 0 18px; margin-bottom:0;
 }
-:root[data-theme="dark"] header,
-@media (prefers-color-scheme: dark){}
 header .wrap{padding-bottom:0}
 .brand{display:flex; align-items:center; gap:12px; flex-wrap:wrap}
 .logo{
@@ -396,7 +394,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
   <section class="panel" id="p-matriz">
     <div class="card">
       <h2>Matriz completa de contradicciones</h2>
-      <p class="sub">Filas = parámetro que empeora · Columnas = parámetro que mejora. Pulse una celda con datos para abrirla en el resolvedor; pulse un encabezado para conocer el parámetro.</p>
+      <p class="sub">Filas = parámetro que mejora · Columnas = parámetro que empeora. Pulse una celda con datos para abrirla en el resolvedor; pulse un encabezado para conocer el parámetro.</p>
       <div class="mtools">
         <button class="btn" id="btnResetHl" type="button">Quitar resaltado</button>
         <span class="sub" style="margin:0" id="mxInfo"></span>
@@ -518,7 +516,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
 
 <!-- ══════════════════ DATOS ══════════════════ -->
 <script type="application/json" id="data-parametros">{"parametros": [{"n": 1, "nombre": "Peso del objeto en movimiento", "categoria": "Masa / Peso", "aplicacion": "Aligeramiento estructural, análisis inercial"}, {"n": 2, "nombre": "Peso del objeto estático", "categoria": "Masa / Peso", "aplicacion": "Aligeramiento estructural, análisis inercial"}, {"n": 3, "nombre": "Longitud del objeto en movimiento", "categoria": "Dimensión", "aplicacion": "Control dimensional, cadenas de tolerancias"}, {"n": 4, "nombre": "Longitud del objeto estático", "categoria": "Dimensión", "aplicacion": "Control dimensional, cadenas de tolerancias"}, {"n": 5, "nombre": "Área del objeto en movimiento", "categoria": "Área", "aplicacion": "Superficies funcionales, tribología, transferencia de calor"}, {"n": 6, "nombre": "Área del objeto estático", "categoria": "Área", "aplicacion": "Superficies funcionales, tribología, transferencia de calor"}, {"n": 7, "nombre": "Volumen del objeto en movimiento", "categoria": "Volumen", "aplicacion": "Diseño compacto, empaquetamiento, envolvente"}, {"n": 8, "nombre": "Volumen del objeto estático", "categoria": "Volumen", "aplicacion": "Diseño compacto, empaquetamiento, envolvente"}, {"n": 9, "nombre": "Velocidad", "categoria": "Cinemática", "aplicacion": "Relaciones de transmisión, velocidades críticas"}, {"n": 10, "nombre": "Fuerza", "categoria": "Fuerzas y esfuerzos", "aplicacion": "Análisis estático y dinámico, FEM estructural"}, {"n": 11, "nombre": "Estrés / Presión", "categoria": "Fuerzas y esfuerzos", "aplicacion": "Análisis estático y dinámico, FEM estructural"}, {"n": 12, "nombre": "Forma", "categoria": "Geometría", "aplicacion": "Perfil de dientes, geometría de carcasa, nervaduras"}, {"n": 13, "nombre": "Estabilidad de composición del objeto", "categoria": "Estabilidad", "aplicacion": "Diseño robusto, estabilidad vibratoria y modal"}, {"n": 14, "nombre": "Resistencia / Fuerza estructural", "categoria": "Resistencia", "aplicacion": "Selección de materiales, resistencia a flexión y contacto"}, {"n": 15, "nombre": "Duración de acción del objeto en movimiento", "categoria": "Vida útil", "aplicacion": "Durabilidad, vida de rodamientos, desgaste"}, {"n": 16, "nombre": "Duración de acción del objeto estático", "categoria": "Vida útil", "aplicacion": "Durabilidad, vida de rodamientos, desgaste"}, {"n": 17, "nombre": "Temperatura", "categoria": "Térmica", "aplicacion": "Gestión térmica, dilataciones, lubricación"}, {"n": 18, "nombre": "Iluminación / Intensidad", "categoria": "Óptica / Señal", "aplicacion": "Instrumentación, sensores ópticos, señalización"}, {"n": 19, "nombre": "Uso de energía del objeto en movimiento", "categoria": "Energía", "aplicacion": "Eficiencia energética, pérdidas por fricción"}, {"n": 20, "nombre": "Uso de energía del objeto estático", "categoria": "Energía", "aplicacion": "Eficiencia energética, pérdidas por fricción"}, {"n": 21, "nombre": "Potencia", "categoria": "Potencia", "aplicacion": "Dimensionamiento de motores y actuadores"}, {"n": 22, "nombre": "Pérdida de energía", "categoria": "Pérdidas energéticas", "aplicacion": "Rendimiento de la transmisión, pérdidas por engrane"}, {"n": 23, "nombre": "Pérdida de sustancia", "categoria": "Pérdidas materiales", "aplicacion": "Desgaste, pitting, corrosión, fuga de lubricante"}, {"n": 24, "nombre": "Pérdida de información", "categoria": "Información", "aplicacion": "Monitoreo de condición, adquisición de datos"}, {"n": 25, "nombre": "Pérdida de tiempo", "categoria": "Tiempo de proceso", "aplicacion": "Tiempos de ciclo, montaje, puesta a punto"}, {"n": 26, "nombre": "Cantidad de sustancia / Materia", "categoria": "Cantidad de material", "aplicacion": "Consumibles, lubricantes, material de aporte"}, {"n": 27, "nombre": "Confiabilidad", "categoria": "Confiabilidad", "aplicacion": "FMEA, diseño a prueba de fallas"}, {"n": 28, "nombre": "Precisión de medición", "categoria": "Metrología", "aplicacion": "Calibración, incertidumbre de medición, EMA"}, {"n": 29, "nombre": "Precisión de fabricación", "categoria": "Precisión de fabricación", "aplicacion": "GD&T, tolerancias de mecanizado, calidad AGMA"}, {"n": 30, "nombre": "Efectos dañinos sobre el objeto", "categoria": "Efectos dañinos", "aplicacion": "Vibración, ruido, fatiga, efectos secundarios"}, {"n": 31, "nombre": "Efectos secundarios dañinos", "categoria": "Efectos dañinos", "aplicacion": "Vibración, ruido, fatiga, efectos secundarios"}, {"n": 32, "nombre": "Facilidad de fabricación", "categoria": "Fabricabilidad", "aplicacion": "DFM, procesos de mecanizado y fundición"}, {"n": 33, "nombre": "Facilidad de operación", "categoria": "Operabilidad", "aplicacion": "Ergonomía, interfaz hombre-máquina, didáctica"}, {"n": 34, "nombre": "Facilidad de reparación", "categoria": "Mantenibilidad", "aplicacion": "Mantenimiento, desmontaje, MTTR"}, {"n": 35, "nombre": "Adaptabilidad / Versatilidad", "categoria": "Adaptabilidad", "aplicacion": "Diseño modular, intercambiabilidad"}, {"n": 36, "nombre": "Complejidad del dispositivo", "categoria": "Complejidad", "aplicacion": "Simplificación de sistemas y lazos de control"}, {"n": 37, "nombre": "Complejidad de control", "categoria": "Complejidad", "aplicacion": "Simplificación de sistemas y lazos de control"}, {"n": 38, "nombre": "Nivel de automatización", "categoria": "Automatización", "aplicacion": "Instrumentación automática, control"}, {"n": 39, "nombre": "Productividad", "categoria": "Productividad", "aplicacion": "Capacidad, disponibilidad del equipo"}]}</script>
-<script type="application/json" id="data-principios">{"principios": [{"n": 1, "nombre": "Segmentación", "descripcion": "Dividir un objeto en partes independientes; hacerlo fácilmente desmontable; aumentar el grado de fragmentación.", "ejemploMec": "Bastidor modular; carcasa partida en el plano de ejes para montaje; eje hueco segmentado.", "sub": ["División en partes independientes", "Objeto desmontable", "Aumentar el grado de fraccionamiento"]}, {"n": 2, "nombre": "Extracción", "descripcion": "Separar una parte o propiedad interferente del objeto; extraer únicamente la parte o propiedad necesaria.", "ejemploMec": "Extraer la fuente de vibración a un soporte aislado; disipar calor mediante aletas sin alterar la pieza funcional.", "sub": ["Extraer la parte o propiedad dañina", "Extraer solo la parte útil necesaria"]}, {"n": 3, "nombre": "Calidad local", "descripcion": "Pasar de una estructura homogénea a una heterogénea; que cada parte opere en su condición óptima y cumpla una función distinta.", "ejemploMec": "Eje de sección variable según el diagrama de torque; nervaduras localizadas donde la carcasa presenta mayor deformación modal.", "sub": ["Transición homogéneo → heterogéneo", "Cada parte con función distinta", "Cada parte en condición óptima"]}, {"n": 4, "nombre": "Asimetría", "descripcion": "Si el objeto es simétrico, introducir asimetría; si ya es asimétrico, aumentar el grado de asimetría.", "ejemploMec": "Rodamiento de rodillos cónicos para carga combinada; nervadura asimétrica para romper la simetría modal de una tapa.", "sub": ["Introducir asimetría", "Aumentar la asimetría existente"]}, {"n": 5, "nombre": "Combinación", "descripcion": "Combinar en el espacio objetos o partes homogéneas; combinar en el tiempo operaciones contiguas.", "ejemploMec": "Embrague-freno integrado; bomba de lubricación accionada por el propio eje de entrada.", "sub": ["Combinación espacial", "Combinación temporal"]}, {"n": 6, "nombre": "Universalidad", "descripcion": "Hacer que una parte cumpla varias funciones y eliminar así otras partes.", "ejemploMec": "Buje que actúa simultáneamente como sello y superficie de apoyo; tapa que sirve de brida de montaje.", "sub": ["Multifunción", "Eliminar partes especializadas"]}, {"n": 7, "nombre": "Anidamiento (Matrioshka)", "descripcion": "Colocar un objeto dentro de otro; hacer pasar un objeto a través de la cavidad de otro.", "ejemploMec": "Eje hueco con eje interior concéntrico; tren epicicloidal anidado; columna telescópica.", "sub": ["Objeto dentro de objeto", "Paso a través de una cavidad"]}, {"n": 8, "nombre": "Contrapeso", "descripcion": "Compensar el peso o la fuerza del objeto uniéndolo a otro que aporte sustentación, o mediante fuerzas del medio.", "ejemploMec": "Contrapesos de cigüeñal; masas de equilibrado en rotores; pluma de grúa contrapesada.", "sub": ["Compensación por otro objeto", "Compensación por fuerzas del medio"]}, {"n": 9, "nombre": "Acción previa de compensación", "descripcion": "Si se prevé una acción perjudicial, contrarrestarla de antemano con una acción opuesta.", "ejemploMec": "Precarga de rodamientos; pretensado de pernos críticos; compensación previa de la flexión del eje.", "sub": ["Contraccionar antes de que ocurra", "Aplicar pre-esfuerzo opuesto"]}, {"n": 10, "nombre": "Acción preliminar", "descripcion": "Realizar de antemano el cambio requerido, total o parcialmente; preposicionar los objetos para actuar sin pérdida de tiempo.", "ejemploMec": "Mecanizado con creces de acabado previstas; templado previo de superficies de desgaste; plantillas y utillajes de montaje.", "sub": ["Cambio favorable anticipado", "Preposicionamiento"]}, {"n": 11, "nombre": "Amortiguación previa", "descripcion": "Compensar una confiabilidad relativamente baja con medidas de emergencia preparadas de antemano.", "ejemploMec": "Válvula de alivio en circuito hidráulico; pasador fusible que cede antes que el tren de engranajes.", "sub": ["Medidas de emergencia anticipadas"]}, {"n": 12, "nombre": "Equipotencialidad", "descripcion": "Cambiar las condiciones de trabajo para evitar tener que elevar o descender el objeto.", "ejemploMec": "Foso de mantenimiento a nivel de piso; bancada a altura de trabajo fija; transferencia sobre rodillos al mismo nivel.", "sub": ["Eliminar cambios de nivel"]}, {"n": 13, "nombre": "Inversión", "descripcion": "Invertir la acción empleada; hacer móvil lo fijo y fijo lo móvil; invertir el objeto.", "ejemploMec": "Girar la pieza en lugar de la herramienta; husillo fijo con tuerca giratoria; ensayo modal con estructura libre en vez de empotrada.", "sub": ["Invertir la acción", "Intercambiar móvil y fijo", "Voltear el objeto"]}, {"n": 14, "nombre": "Esfericidad — Curvatura", "descripcion": "Sustituir partes rectilíneas por curvas o esféricas; emplear rodillos, bolas y espirales; pasar de movimiento lineal a rotativo.", "ejemploMec": "Guías de bolas recirculantes; husillo de bolas; transición de leva lineal a leva espiral.", "sub": ["Superficies curvas o esféricas", "Rodillos, bolas y espirales", "Lineal → rotativo", "Fuerza centrífuga"]}, {"n": 15, "nombre": "Dinamismo", "descripcion": "Hacer que las características del objeto o del proceso sean ajustables u óptimas en cada etapa; dividir el objeto en partes con movilidad relativa.", "ejemploMec": "Acoplamiento flexible que admite desalineación; suspensión adaptativa; amortiguador sintonizable.", "sub": ["Características ajustables", "Partes con movilidad relativa", "Rígido → flexible"]}, {"n": 16, "nombre": "Acción parcial o excesiva", "descripcion": "Si resulta difícil obtener el 100 % del efecto deseado, aplicar algo más o algo menos del mismo.", "ejemploMec": "Sobredimensionar el caudal de lubricante para garantizar película; pasada de desbaste con exceso controlado de material.", "sub": ["Ligeramente más", "Ligeramente menos"]}, {"n": 17, "nombre": "Transición a otra dimensión", "descripcion": "Pasar de una a dos o tres dimensiones; disponer en capas; inclinar o reorientar el objeto; usar la cara opuesta.", "ejemploMec": "Dentado helicoidal, que inclina la línea de contacto; distribución de componentes en varios planos; nervado en dos direcciones.", "sub": ["Pasar a 2D o 3D", "Disposición multicapa", "Inclinar o reorientar", "Usar la cara opuesta"]}, {"n": 18, "nombre": "Vibraciones mecánicas", "descripcion": "Hacer oscilar el objeto; aumentar su frecuencia; aprovechar la resonancia; emplear ultrasonidos o piezoeléctricos.", "ejemploMec": "Soldadura y limpieza por ultrasonido; alimentador vibratorio; excitación piezoeléctrica en ensayos dinámicos.", "sub": ["Inducir oscilación", "Aumentar la frecuencia", "Emplear la resonancia", "Ultrasonidos y piezoeléctricos"]}, {"n": 19, "nombre": "Acción periódica", "descripcion": "Sustituir la acción continua por una periódica o pulsante; modificar la frecuencia; aprovechar las pausas.", "ejemploMec": "Lubricación intermitente programada; avance por pasos en control numérico; frenado pulsante.", "sub": ["Continuo → pulsante", "Modificar la frecuencia", "Aprovechar las pausas"]}, {"n": 20, "nombre": "Continuidad de la acción útil", "descripcion": "Trabajar de forma continua y a plena carga; eliminar movimientos en vacío e intermitencias.", "ejemploMec": "Transmisión continuamente variable; producción en línea sin paradas; retorno de carro con trabajo útil.", "sub": ["Trabajo continuo", "Plena carga permanente", "Eliminar marchas en vacío"]}, {"n": 21, "nombre": "Apresuramiento", "descripcion": "Ejecutar a muy alta velocidad las operaciones perjudiciales o peligrosas.", "ejemploMec": "Mecanizado de alta velocidad para reducir el calor transmitido a la pieza; punzonado rápido para limitar la deformación.", "sub": ["Alta velocidad en operaciones dañinas"]}, {"n": 22, "nombre": "Convertir el perjuicio en beneficio", "descripcion": "Aprovechar factores dañinos para obtener un efecto útil; combinar dos perjuicios que se anulen; amplificar el daño hasta que deje de serlo.", "ejemploMec": "Soldadura por fricción, que aprovecha el calor parásito; uso de la vibración residual para dosificar polvo.", "sub": ["Aprovechar el factor dañino", "Combinar factores dañinos", "Amplificar hasta neutralizar"]}, {"n": 23, "nombre": "Retroalimentación", "descripcion": "Introducir retroalimentación; si ya existe, modificar su magnitud o su influencia.", "ejemploMec": "Control de par por galga extensométrica; servoválvula con realimentación de presión; lazo cerrado de posición.", "sub": ["Introducir realimentación", "Modificar magnitud o influencia"]}, {"n": 24, "nombre": "Mediación", "descripcion": "Emplear un objeto intermediario para transmitir la acción; unir temporalmente el objeto a otro fácilmente separable.", "ejemploMec": "Acoplamiento elástico entre motor y reductor; casquillo cónico de fijación; adaptador de brida intercambiable.", "sub": ["Objeto intermediario", "Unión temporal removible"]}, {"n": 25, "nombre": "Auto-servicio", "descripcion": "Hacer que el objeto se sirva y se repare a sí mismo; aprovechar recursos y residuos disponibles.", "ejemploMec": "Rodamiento con lubricación permanente; canal que reconduce el aceite drenado; autoafilado por desgaste dirigido.", "sub": ["Auto-servicio", "Auto-reparación", "Aprovechar residuos"]}, {"n": 26, "nombre": "Copiado", "descripcion": "Emplear copias, modelos o imágenes en lugar del objeto real, más simples y económicos.", "ejemploMec": "Modelo de elementos finitos que sustituye ensayos destructivos; gemelo digital de la transmisión; fotogrametría de inspección.", "sub": ["Copia o modelo simplificado", "Sustituir el objeto por su imagen", "Cambio de banda espectral"]}, {"n": 27, "nombre": "Objeto desechable barato", "descripcion": "Sustituir un objeto costoso por varios objetos económicos, renunciando a algunas propiedades.", "ejemploMec": "Insertos de corte intercambiables; juntas de un solo uso; pasadores de cizallamiento sacrificiales.", "sub": ["Copia económica", "Sacrificar durabilidad por costo"]}, {"n": 28, "nombre": "Sustitución del sistema mecánico", "descripcion": "Reemplazar un sistema mecánico por uno óptico, acústico, térmico o electromagnético.", "ejemploMec": "Encoder óptico en lugar de final de carrera mecánico; freno por corrientes de Foucault; actuador piezoeléctrico.", "sub": ["Sistema óptico, acústico o térmico", "Campos eléctricos y magnéticos", "Campos variables con partículas activas"]}, {"n": 29, "nombre": "Sistemas neumáticos e hidráulicos", "descripcion": "Sustituir partes sólidas del objeto por gas o líquido.", "ejemploMec": "Cojinete de aire; transmisión hidrostática; amortiguador de gas; apriete hidráulico de manguitos cónicos.", "sub": ["Gas en lugar de sólido", "Líquido en lugar de sólido"]}, {"n": 30, "nombre": "Membranas flexibles y películas delgadas", "descripcion": "Sustituir construcciones convencionales por membranas o películas; aislar el objeto del medio con una película.", "ejemploMec": "Retén de labio flexible; actuador de membrana; recubrimiento delgado de bajo coeficiente de fricción.", "sub": ["Membrana flexible", "Película de aislamiento"]}, {"n": 31, "nombre": "Materiales porosos", "descripcion": "Hacer poroso el objeto o incorporar elementos porosos; rellenar los poros con una sustancia útil.", "ejemploMec": "Cojinete sinterizado autolubricante; estructura celular que amortigua vibración; filtro metálico poroso.", "sub": ["Hacer poroso el objeto", "Rellenar los poros con sustancia útil"]}, {"n": 32, "nombre": "Cambio de color", "descripcion": "Modificar el color o la transparencia del objeto o de su entorno; emplear aditivos y trazadores.", "ejemploMec": "Pintura termocrómica indicadora de sobrecalentamiento; líquidos penetrantes coloreados para detección de fisuras.", "sub": ["Cambio de color", "Cambio de transparencia", "Trazadores luminiscentes"]}, {"n": 33, "nombre": "Homogeneidad", "descripcion": "Fabricar los objetos que interactúan con el objeto dado a partir del mismo material o de uno afín.", "ejemploMec": "Buje y eje de materiales galvánicamente compatibles; junta del mismo polímero que la tubería.", "sub": ["Mismo material entre elementos en contacto"]}, {"n": 34, "nombre": "Eliminación y recuperación", "descripcion": "Hacer que las partes que ya cumplieron su función desaparezcan o se transformen durante la operación.", "ejemploMec": "Mandril de cera perdida; soportes de sacrificio en fabricación aditiva; lubricante que se consume por completo.", "sub": ["Desaparición tras cumplir la función", "Transformación directa durante la operación"]}, {"n": 35, "nombre": "Transformación de parámetros", "descripcion": "Modificar el estado físico o químico, la concentración, la consistencia, la flexibilidad o la temperatura del objeto.", "ejemploMec": "Temple superficial localizado; nitruración de flancos de diente; variación controlada de la viscosidad del lubricante.", "sub": ["Estado físico o químico", "Concentración o consistencia", "Grado de flexibilidad", "Temperatura"]}, {"n": 36, "nombre": "Transición de fase", "descripcion": "Aprovechar los fenómenos asociados al cambio de fase: variación de volumen, absorción o desprendimiento de calor.", "ejemploMec": "Actuador de aleación con memoria de forma; montaje por contracción criogénica; disipador de cambio de fase.", "sub": ["Aprovechar variaciones de volumen", "Aprovechar el calor latente"]}, {"n": 37, "nombre": "Expansión térmica", "descripcion": "Emplear la dilatación o contracción térmica de los materiales; combinar materiales de coeficientes distintos.", "ejemploMec": "Ajuste por interferencia mediante calentamiento del cubo; bimetálico termostático; pretensado por diferencial térmico.", "sub": ["Dilatación y contracción", "Coeficientes de expansión distintos"]}, {"n": 38, "nombre": "Oxidantes fuertes", "descripcion": "Sustituir el aire por aire enriquecido u oxígeno puro; emplear radiación ionizante u ozono.", "ejemploMec": "Tratamiento superficial con plasma de oxígeno; pasivación acelerada de aceros inoxidables.", "sub": ["Aire enriquecido u oxígeno", "Radiación ionizante y ozono"]}, {"n": 39, "nombre": "Atmósfera inerte", "descripcion": "Sustituir el medio habitual por uno inerte o realizar el proceso en vacío.", "ejemploMec": "Soldadura bajo atmósfera de argón; sinterizado en horno de vacío; tratamiento térmico en nitrógeno.", "sub": ["Atmósfera inerte", "Proceso en vacío"]}, {"n": 40, "nombre": "Materiales compuestos", "descripcion": "Sustituir materiales homogéneos por materiales compuestos o híbridos.", "ejemploMec": "Carcasa híbrida metal-polímero para amortiguamiento; rueda dentada con corona de poliamida sobre núcleo de acero.", "sub": ["Homogéneo → compuesto"]}]}</script>
+<script type="application/json" id="data-principios">{"principios": [{"n": 1, "nombre": "Segmentación", "descripcion": "Dividir un objeto en partes independientes; hacerlo fácilmente desmontable; aumentar el grado de fragmentación.", "ejemploMec": "Bastidor modular; carcasa partida en el plano de ejes para montaje; eje hueco segmentado.", "sub": ["División en partes independientes", "Objeto desmontable", "Aumentar el grado de fraccionamiento"]}, {"n": 2, "nombre": "Extracción", "descripcion": "Separar una parte o propiedad interferente del objeto; extraer únicamente la parte o propiedad necesaria.", "ejemploMec": "Extraer la fuente de vibración a un soporte aislado; disipar calor mediante aletas sin alterar la pieza funcional.", "sub": ["Extraer la parte o propiedad dañina", "Extraer solo la parte útil necesaria"]}, {"n": 3, "nombre": "Calidad local", "descripcion": "Pasar de una estructura homogénea a una heterogénea; que cada parte opere en su condición óptima y cumpla una función distinta.", "ejemploMec": "Eje de sección variable según el diagrama de torque; nervaduras localizadas donde la carcasa presenta mayor deformación modal.", "sub": ["Transición homogéneo → heterogéneo", "Cada parte con función distinta", "Cada parte en condición óptima"]}, {"n": 4, "nombre": "Asimetría", "descripcion": "Si el objeto es simétrico, introducir asimetría; si ya es asimétrico, aumentar el grado de asimetría.", "ejemploMec": "Rodamiento de rodillos cónicos para carga combinada; nervadura asimétrica para romper la simetría modal de una tapa.", "sub": ["Introducir asimetría", "Aumentar la asimetría existente"]}, {"n": 5, "nombre": "Combinación", "descripcion": "Combinar en el espacio objetos o partes homogéneas; combinar en el tiempo operaciones contiguas.", "ejemploMec": "Embrague-freno integrado; bomba de lubricación accionada por el propio eje de entrada.", "sub": ["Combinación espacial", "Combinación temporal"]}, {"n": 6, "nombre": "Universalidad", "descripcion": "Hacer que una parte cumpla varias funciones y eliminar así otras partes.", "ejemploMec": "Buje que actúa simultáneamente como sello y superficie de apoyo; tapa que sirve de brida de montaje.", "sub": ["Multifunción", "Eliminar partes especializadas"]}, {"n": 7, "nombre": "Anidamiento", "descripcion": "Colocar un objeto dentro de otro; hacer pasar un objeto a través de la cavidad de otro.", "ejemploMec": "Eje hueco con eje interior concéntrico; tren epicicloidal anidado; columna telescópica.", "sub": ["Objeto dentro de objeto", "Paso a través de una cavidad"]}, {"n": 8, "nombre": "Contrapeso", "descripcion": "Compensar el peso o la fuerza del objeto uniéndolo a otro que aporte sustentación, o mediante fuerzas del medio.", "ejemploMec": "Contrapesos de cigüeñal; masas de equilibrado en rotores; pluma de grúa contrapesada.", "sub": ["Compensación por otro objeto", "Compensación por fuerzas del medio"]}, {"n": 9, "nombre": "Acción previa de compensación", "descripcion": "Si se prevé una acción perjudicial, contrarrestarla de antemano con una acción opuesta.", "ejemploMec": "Precarga de rodamientos; pretensado de pernos críticos; compensación previa de la flexión del eje.", "sub": ["Contraccionar antes de que ocurra", "Aplicar pre-esfuerzo opuesto"]}, {"n": 10, "nombre": "Acción preliminar", "descripcion": "Realizar de antemano el cambio requerido, total o parcialmente; preposicionar los objetos para actuar sin pérdida de tiempo.", "ejemploMec": "Mecanizado con creces de acabado previstas; templado previo de superficies de desgaste; plantillas y utillajes de montaje.", "sub": ["Cambio favorable anticipado", "Preposicionamiento"]}, {"n": 11, "nombre": "Amortiguación previa", "descripcion": "Compensar una confiabilidad relativamente baja con medidas de emergencia preparadas de antemano.", "ejemploMec": "Válvula de alivio en circuito hidráulico; pasador fusible que cede antes que el tren de engranajes.", "sub": ["Medidas de emergencia anticipadas"]}, {"n": 12, "nombre": "Equipotencialidad", "descripcion": "Cambiar las condiciones de trabajo para evitar tener que elevar o descender el objeto.", "ejemploMec": "Foso de mantenimiento a nivel de piso; bancada a altura de trabajo fija; transferencia sobre rodillos al mismo nivel.", "sub": ["Eliminar cambios de nivel"]}, {"n": 13, "nombre": "Inversión", "descripcion": "Invertir la acción empleada; hacer móvil lo fijo y fijo lo móvil; invertir el objeto.", "ejemploMec": "Girar la pieza en lugar de la herramienta; husillo fijo con tuerca giratoria; ensayo modal con estructura libre en vez de empotrada.", "sub": ["Invertir la acción", "Intercambiar móvil y fijo", "Voltear el objeto"]}, {"n": 14, "nombre": "Esfericidad y curvatura", "descripcion": "Sustituir partes rectilíneas por curvas o esféricas; emplear rodillos, bolas y espirales; pasar de movimiento lineal a rotativo.", "ejemploMec": "Guías de bolas recirculantes; husillo de bolas; transición de leva lineal a leva espiral.", "sub": ["Superficies curvas o esféricas", "Rodillos, bolas y espirales", "Lineal → rotativo", "Fuerza centrífuga"]}, {"n": 15, "nombre": "Dinamismo", "descripcion": "Hacer que las características del objeto o del proceso sean ajustables u óptimas en cada etapa; dividir el objeto en partes con movilidad relativa.", "ejemploMec": "Acoplamiento flexible que admite desalineación; suspensión adaptativa; amortiguador sintonizable.", "sub": ["Características ajustables", "Partes con movilidad relativa", "Rígido → flexible"]}, {"n": 16, "nombre": "Acción parcial o excesiva", "descripcion": "Si resulta difícil obtener el 100 % del efecto deseado, aplicar algo más o algo menos del mismo.", "ejemploMec": "Sobredimensionar el caudal de lubricante para garantizar película; pasada de desbaste con exceso controlado de material.", "sub": ["Ligeramente más", "Ligeramente menos"]}, {"n": 17, "nombre": "Transición a otra dimensión", "descripcion": "Pasar de una a dos o tres dimensiones; disponer en capas; inclinar o reorientar el objeto; usar la cara opuesta.", "ejemploMec": "Dentado helicoidal, que inclina la línea de contacto; distribución de componentes en varios planos; nervado en dos direcciones.", "sub": ["Pasar a 2D o 3D", "Disposición multicapa", "Inclinar o reorientar", "Usar la cara opuesta"]}, {"n": 18, "nombre": "Vibraciones mecánicas", "descripcion": "Hacer oscilar el objeto; aumentar su frecuencia; aprovechar la resonancia; emplear ultrasonidos o piezoeléctricos.", "ejemploMec": "Soldadura y limpieza por ultrasonido; alimentador vibratorio; excitación piezoeléctrica en ensayos dinámicos.", "sub": ["Inducir oscilación", "Aumentar la frecuencia", "Emplear la resonancia", "Ultrasonidos y piezoeléctricos"]}, {"n": 19, "nombre": "Acción periódica", "descripcion": "Sustituir la acción continua por una periódica o pulsante; modificar la frecuencia; aprovechar las pausas.", "ejemploMec": "Lubricación intermitente programada; avance por pasos en control numérico; frenado pulsante.", "sub": ["Continuo → pulsante", "Modificar la frecuencia", "Aprovechar las pausas"]}, {"n": 20, "nombre": "Continuidad de la acción útil", "descripcion": "Trabajar de forma continua y a plena carga; eliminar movimientos en vacío e intermitencias.", "ejemploMec": "Transmisión continuamente variable; producción en línea sin paradas; retorno de carro con trabajo útil.", "sub": ["Trabajo continuo", "Plena carga permanente", "Eliminar marchas en vacío"]}, {"n": 21, "nombre": "Apresuramiento", "descripcion": "Ejecutar a muy alta velocidad las operaciones perjudiciales o peligrosas.", "ejemploMec": "Mecanizado de alta velocidad para reducir el calor transmitido a la pieza; punzonado rápido para limitar la deformación.", "sub": ["Alta velocidad en operaciones dañinas"]}, {"n": 22, "nombre": "Convertir el perjuicio en beneficio", "descripcion": "Aprovechar factores dañinos para obtener un efecto útil; combinar dos perjuicios que se anulen; amplificar el daño hasta que deje de serlo.", "ejemploMec": "Soldadura por fricción, que aprovecha el calor parásito; uso de la vibración residual para dosificar polvo.", "sub": ["Aprovechar el factor dañino", "Combinar factores dañinos", "Amplificar hasta neutralizar"]}, {"n": 23, "nombre": "Retroalimentación", "descripcion": "Introducir retroalimentación; si ya existe, modificar su magnitud o su influencia.", "ejemploMec": "Control de par por galga extensométrica; servoválvula con realimentación de presión; lazo cerrado de posición.", "sub": ["Introducir realimentación", "Modificar magnitud o influencia"]}, {"n": 24, "nombre": "Mediación", "descripcion": "Emplear un objeto intermediario para transmitir la acción; unir temporalmente el objeto a otro fácilmente separable.", "ejemploMec": "Acoplamiento elástico entre motor y reductor; casquillo cónico de fijación; adaptador de brida intercambiable.", "sub": ["Objeto intermediario", "Unión temporal removible"]}, {"n": 25, "nombre": "Auto-servicio", "descripcion": "Hacer que el objeto se sirva y se repare a sí mismo; aprovechar recursos y residuos disponibles.", "ejemploMec": "Rodamiento con lubricación permanente; canal que reconduce el aceite drenado; autoafilado por desgaste dirigido.", "sub": ["Auto-servicio", "Auto-reparación", "Aprovechar residuos"]}, {"n": 26, "nombre": "Copiado", "descripcion": "Emplear copias, modelos o imágenes en lugar del objeto real, más simples y económicos.", "ejemploMec": "Modelo de elementos finitos que sustituye ensayos destructivos; gemelo digital de la transmisión; fotogrametría de inspección.", "sub": ["Copia o modelo simplificado", "Sustituir el objeto por su imagen", "Cambio de banda espectral"]}, {"n": 27, "nombre": "Objeto desechable barato", "descripcion": "Sustituir un objeto costoso por varios objetos económicos, renunciando a algunas propiedades.", "ejemploMec": "Insertos de corte intercambiables; juntas de un solo uso; pasadores de cizallamiento sacrificiales.", "sub": ["Copia económica", "Sacrificar durabilidad por costo"]}, {"n": 28, "nombre": "Sustitución del sistema mecánico", "descripcion": "Reemplazar un sistema mecánico por uno óptico, acústico, térmico o electromagnético.", "ejemploMec": "Encoder óptico en lugar de final de carrera mecánico; freno por corrientes de Foucault; actuador piezoeléctrico.", "sub": ["Sistema óptico, acústico o térmico", "Campos eléctricos y magnéticos", "Campos variables con partículas activas"]}, {"n": 29, "nombre": "Sistemas neumáticos e hidráulicos", "descripcion": "Sustituir partes sólidas del objeto por gas o líquido.", "ejemploMec": "Cojinete de aire; transmisión hidrostática; amortiguador de gas; apriete hidráulico de manguitos cónicos.", "sub": ["Gas en lugar de sólido", "Líquido en lugar de sólido"]}, {"n": 30, "nombre": "Membranas flexibles y películas delgadas", "descripcion": "Sustituir construcciones convencionales por membranas o películas; aislar el objeto del medio con una película.", "ejemploMec": "Retén de labio flexible; actuador de membrana; recubrimiento delgado de bajo coeficiente de fricción.", "sub": ["Membrana flexible", "Película de aislamiento"]}, {"n": 31, "nombre": "Materiales porosos", "descripcion": "Hacer poroso el objeto o incorporar elementos porosos; rellenar los poros con una sustancia útil.", "ejemploMec": "Cojinete sinterizado autolubricante; estructura celular que amortigua vibración; filtro metálico poroso.", "sub": ["Hacer poroso el objeto", "Rellenar los poros con sustancia útil"]}, {"n": 32, "nombre": "Cambio de color", "descripcion": "Modificar el color o la transparencia del objeto o de su entorno; emplear aditivos y trazadores.", "ejemploMec": "Pintura termocrómica indicadora de sobrecalentamiento; líquidos penetrantes coloreados para detección de fisuras.", "sub": ["Cambio de color", "Cambio de transparencia", "Trazadores luminiscentes"]}, {"n": 33, "nombre": "Homogeneidad", "descripcion": "Fabricar los objetos que interactúan con el objeto dado a partir del mismo material o de uno afín.", "ejemploMec": "Buje y eje de materiales galvánicamente compatibles; junta del mismo polímero que la tubería.", "sub": ["Mismo material entre elementos en contacto"]}, {"n": 34, "nombre": "Eliminación y recuperación", "descripcion": "Hacer que las partes que ya cumplieron su función desaparezcan o se transformen durante la operación.", "ejemploMec": "Mandril de cera perdida; soportes de sacrificio en fabricación aditiva; lubricante que se consume por completo.", "sub": ["Desaparición tras cumplir la función", "Transformación directa durante la operación"]}, {"n": 35, "nombre": "Transformación de parámetros", "descripcion": "Modificar el estado físico o químico, la concentración, la consistencia, la flexibilidad o la temperatura del objeto.", "ejemploMec": "Temple superficial localizado; nitruración de flancos de diente; variación controlada de la viscosidad del lubricante.", "sub": ["Estado físico o químico", "Concentración o consistencia", "Grado de flexibilidad", "Temperatura"]}, {"n": 36, "nombre": "Transición de fase", "descripcion": "Aprovechar los fenómenos asociados al cambio de fase: variación de volumen, absorción o desprendimiento de calor.", "ejemploMec": "Actuador de aleación con memoria de forma; montaje por contracción criogénica; disipador de cambio de fase.", "sub": ["Aprovechar variaciones de volumen", "Aprovechar el calor latente"]}, {"n": 37, "nombre": "Expansión térmica", "descripcion": "Emplear la dilatación o contracción térmica de los materiales; combinar materiales de coeficientes distintos.", "ejemploMec": "Ajuste por interferencia mediante calentamiento del cubo; bimetálico termostático; pretensado por diferencial térmico.", "sub": ["Dilatación y contracción", "Coeficientes de expansión distintos"]}, {"n": 38, "nombre": "Oxidantes fuertes", "descripcion": "Sustituir el aire por aire enriquecido u oxígeno puro; emplear radiación ionizante u ozono.", "ejemploMec": "Tratamiento superficial con plasma de oxígeno; pasivación acelerada de aceros inoxidables.", "sub": ["Aire enriquecido u oxígeno", "Radiación ionizante y ozono"]}, {"n": 39, "nombre": "Atmósfera inerte", "descripcion": "Sustituir el medio habitual por uno inerte o realizar el proceso en vacío.", "ejemploMec": "Soldadura bajo atmósfera de argón; sinterizado en horno de vacío; tratamiento térmico en nitrógeno.", "sub": ["Atmósfera inerte", "Proceso en vacío"]}, {"n": 40, "nombre": "Materiales compuestos", "descripcion": "Sustituir materiales homogéneos por materiales compuestos o híbridos.", "ejemploMec": "Carcasa híbrida metal-polímero para amortiguamiento; rueda dentada con corona de poliamida sobre núcleo de acero.", "sub": ["Homogéneo → compuesto"]}]}</script>
 <script type="application/json" id="data-matriz">{"matriz": {"1-3": [15, 8, 29, 34], "1-5": [29, 17, 38, 34], "1-7": [29, 2, 40, 28], "1-9": [2, 8, 15, 38], "1-10": [8, 10, 18, 37], "1-11": [10, 36, 37, 40], "1-12": [10, 14, 35, 40], "1-13": [1, 35, 19, 39], "1-14": [28, 27, 18, 40], "1-15": [5, 34, 31, 35], "1-17": [6, 29, 4, 38], "1-18": [19, 1, 32], "1-19": [35, 12, 34, 31], "1-21": [12, 36, 18, 31], "1-22": [6, 2, 34, 19], "1-23": [5, 35, 3, 31], "1-24": [10, 24, 35], "1-25": [10, 35, 20, 28], "1-26": [3, 26, 18, 31], "1-27": [1, 3, 11, 27], "1-28": [28, 27, 35, 26], "1-29": [28, 35, 26, 18], "1-30": [22, 21, 18, 27], "1-31": [22, 35, 31, 39], "1-32": [27, 28, 1, 36], "1-33": [35, 3, 2, 24], "1-34": [2, 27, 28, 11], "1-35": [29, 5, 15, 8], "1-36": [26, 30, 36, 34], "1-37": [28, 29, 26, 32], "1-38": [26, 35, 18, 19], "1-39": [35, 3, 24, 37], "2-3": [10, 1, 29, 35], "2-4": [35, 30, 13, 2], "2-6": [5, 35, 14, 2], "2-10": [8, 10, 19, 35], "2-11": [13, 29, 10, 18], "2-12": [13, 10, 29, 14], "2-13": [26, 39, 1, 40], "2-14": [28, 2, 10, 27], "2-16": [2, 27, 19, 6], "2-17": [28, 19, 32, 22], "2-18": [19, 32, 35], "2-20": [18, 19, 28, 1], "2-21": [15, 19, 18, 22], "2-22": [18, 19, 28, 15], "2-23": [5, 8, 13, 30], "2-24": [10, 15, 35], "2-25": [10, 20, 35, 26], "2-26": [19, 6, 18, 26], "2-27": [10, 28, 8, 3], "2-28": [18, 26, 28], "2-29": [10, 1, 35, 17], "2-30": [2, 19, 22, 37], "2-31": [35, 22, 1, 39], "2-32": [28, 1, 9], "2-33": [6, 13, 1, 25], "2-34": [2, 27, 28, 11], "2-35": [19, 15, 29], "2-36": [1, 10, 26, 39], "2-37": [25, 28, 17, 15], "2-38": [2, 26, 35], "2-39": [1, 28, 15, 35], "3-1": [8, 15, 29, 34], "3-5": [15, 17, 4], "3-7": [7, 17, 4, 35], "3-9": [13, 4, 8], "3-10": [17, 10, 4], "3-11": [1, 8, 35], "3-12": [1, 8, 10, 29], "3-13": [1, 8, 15, 34], "3-14": [8, 35, 29, 34], "3-15": [19], "3-17": [10, 15, 19], "3-18": [32], "3-19": [8, 35, 24], "3-21": [1, 35], "3-22": [7, 2, 35, 39], "3-23": [4, 29, 23, 10], "3-24": [1, 24], "3-25": [15, 2, 29], "3-26": [29, 35], "3-27": [10, 14, 29, 40], "3-28": [28, 32, 4], "3-29": [10, 28, 29, 37], "3-30": [1, 15, 17, 24], "3-31": [17, 15], "3-32": [1, 29, 17], "3-33": [15, 29, 35, 4], "3-34": [1, 28, 10], "3-35": [14, 15, 1, 16], "3-36": [1, 19, 26, 24], "3-37": [35, 1, 26, 24], "3-38": [17, 24, 26, 16], "3-39": [14, 4, 28, 29], "4-2": [35, 28, 40, 29], "4-6": [17, 7, 10, 40], "4-8": [35, 8, 2, 14], "4-10": [28, 10], "4-11": [1, 14, 35], "4-12": [13, 14, 15, 7], "4-13": [39, 37, 35], "4-14": [15, 14, 28, 26], "4-16": [1, 40, 35], "4-17": [3, 35, 38, 18], "4-18": [3, 25], "4-20": [12, 8], "4-21": [6, 28], "4-22": [10, 28, 24, 35], "4-23": [24, 26, 30, 29], "4-24": [24, 26], "4-25": [30, 29, 14], "4-27": [15, 29, 28], "4-28": [32, 28, 3], "4-29": [2, 32, 10], "4-30": [1, 18], "4-32": [15, 17, 27], "4-33": [2, 25], "4-34": [3], "4-35": [1, 35], "4-36": [1, 26], "4-37": [26], "4-39": [30, 14, 7, 26], "5-1": [2, 17, 29, 4], "5-3": [14, 15, 18, 4], "5-7": [7, 14, 17, 4], "5-9": [29, 30, 4, 34], "5-10": [19, 30, 35, 2], "5-11": [10, 15, 36, 28], "5-12": [5, 34, 29, 4], "5-13": [11, 2, 13, 39], "5-14": [3, 15, 40, 14], "5-15": [6, 3], "5-17": [2, 15, 16], "5-18": [15, 32, 19, 13], "5-19": [19, 32], "5-21": [19, 10, 32, 18], "5-22": [15, 17, 30, 26], "5-23": [10, 35, 2, 39], "5-24": [30, 26], "5-25": [26, 4], "5-26": [29, 30, 6, 13], "5-27": [29, 9], "5-28": [26, 28, 32, 3], "5-29": [2, 32], "5-30": [22, 33, 28, 1], "5-31": [17, 2, 18, 39], "5-32": [13, 1, 26, 24], "5-33": [15, 17, 13, 16], "5-34": [15, 13, 10, 1], "5-35": [15, 30], "5-36": [14, 1, 13], "5-37": [2, 36, 26, 18], "5-38": [14, 30, 28, 23], "5-39": [10, 26, 34, 2], "6-2": [30, 2, 14, 18], "6-4": [26, 7, 9, 39], "6-10": [1, 18, 35, 36], "6-11": [10, 15, 36, 37], "6-12": [2, 38], "6-13": [40], "6-14": [9, 40, 28], "6-16": [2, 10, 19, 30], "6-17": [35, 39, 38], "6-22": [17, 32], "6-23": [17, 7, 30], "6-24": [10, 14, 18, 39], "6-25": [30, 16], "6-26": [10, 35, 4, 18], "6-27": [2, 18, 40, 4], "6-28": [32, 35, 40, 4], "6-29": [26, 28, 32, 3], "6-30": [2, 29, 18, 36], "6-31": [27, 2, 39, 35], "6-32": [22, 1, 40], "6-33": [40, 16], "6-34": [16, 4], "6-35": [16], "6-36": [15, 16], "6-37": [1, 18, 36], "6-38": [2, 35, 30, 18], "6-39": [23], "7-1": [2, 26, 29, 40], "7-3": [1, 7, 4, 35], "7-5": [1, 7, 4, 17], "7-9": [29, 4, 38, 34], "7-10": [15, 35, 36, 37], "7-11": [6, 35, 36, 37], "7-12": [1, 15, 29, 4], "7-13": [28, 10, 1, 39], "7-14": [9, 14, 15, 7], "7-15": [6, 35, 4], "7-17": [34, 39, 10, 18], "7-18": [2, 13, 10], "7-19": [35], "7-21": [35, 6, 13, 18], "7-22": [7, 15, 13, 16], "7-23": [36, 39, 34, 10], "7-24": [2, 22], "7-25": [2, 6, 34, 10], "7-26": [29, 30, 7], "7-27": [14, 1, 40, 11], "7-28": [25, 26, 28], "7-29": [25, 28, 2, 16], "7-30": [22, 21, 27, 35], "7-31": [17, 2, 40, 1], "7-32": [29, 1, 40], "7-33": [15, 13, 30, 12], "7-34": [10], "7-35": [15, 29], "7-36": [26, 1], "7-37": [29, 26, 4], "7-38": [35, 34, 16, 24], "7-39": [10, 6, 2, 34], "8-2": [35, 10, 19, 14], "8-4": [35, 8, 2, 14], "8-10": [2, 18, 37], "8-11": [24, 35], "8-12": [7, 2, 35], "8-13": [34, 28, 35, 40], "8-14": [9, 14, 17, 15], "8-16": [35, 34, 38], "8-17": [35, 6, 4], "8-23": [1, 31], "8-25": [35, 16, 32, 18], "8-26": [35, 3], "8-27": [2, 35, 16], "8-29": [35, 10, 25], "8-30": [34, 39, 19, 27], "8-31": [30, 18, 35, 4], "8-32": [35], "8-34": [1], "8-36": [1, 31], "8-37": [2, 17, 26], "8-39": [35, 37, 10, 2], "9-1": [2, 28, 13, 38], "9-3": [13, 14, 8], "9-5": [29, 30, 34], "9-7": [7, 29, 34], "9-10": [13, 28, 15, 19], "9-11": [6, 18, 38, 40], "9-12": [35, 15, 18, 34], "9-13": [28, 33, 1, 18], "9-14": [8, 3, 26, 14], "9-15": [3, 19, 35, 5], "9-17": [28, 30, 36, 2], "9-18": [10, 13, 19], "9-19": [8, 15, 35, 38], "9-21": [19, 35, 38, 2], "9-22": [14, 20, 19, 35], "9-23": [10, 13, 28, 38], "9-24": [13, 26], "9-26": [10, 19, 29, 38], "9-27": [11, 35, 27, 28], "9-28": [28, 32, 1, 24], "9-29": [10, 28, 32, 25], "9-30": [1, 28, 35, 23], "9-31": [2, 24, 35, 21], "9-32": [35, 13, 8, 1], "9-33": [32, 28, 13, 12], "9-34": [34, 2, 28, 27], "9-35": [15, 10, 26], "9-36": [10, 28, 4, 34], "9-37": [3, 34, 27, 16], "9-38": [10, 18], "10-1": [8, 1, 37, 18], "10-2": [18, 13, 1, 28], "10-3": [17, 19, 9, 36], "10-4": [28, 10], "10-5": [19, 10, 15], "10-6": [1, 18, 36, 37], "10-7": [15, 9, 12, 37], "10-8": [2, 36, 18, 37], "10-9": [13, 28, 15, 12], "10-11": [18, 21, 11], "10-12": [10, 35, 40, 34], "10-13": [35, 10, 21], "10-14": [35, 10, 14, 27], "10-15": [19, 2], "10-17": [35, 10, 21], "10-19": [19, 17, 10], "10-20": [1, 16, 36, 37], "10-21": [19, 35, 18, 37], "10-22": [14, 15], "10-23": [8, 35, 40, 5], "10-25": [10, 37, 36], "10-26": [14, 29, 18, 36], "10-27": [3, 35, 13, 21], "10-28": [35, 10, 23, 24], "10-29": [28, 29, 37, 36], "10-30": [1, 35, 40, 18], "10-31": [13, 3, 36, 24], "10-32": [15, 37, 18, 1], "10-33": [1, 28, 3, 25], "10-34": [15, 1, 11], "10-35": [15, 17, 20], "10-36": [26, 35, 10, 18], "10-37": [36, 37, 10, 19], "10-38": [2, 35], "10-39": [3, 28, 35, 37], "11-1": [10, 36, 37, 40], "11-2": [13, 29, 10, 18], "11-3": [35, 10, 36], "11-4": [35, 1, 14, 16], "11-5": [10, 15, 36, 28], "11-6": [10, 15, 36, 37], "11-7": [6, 35, 10], "11-8": [35, 24], "11-9": [6, 35, 36], "11-10": [36, 35, 21], "11-12": [35, 4, 15, 10], "11-13": [35, 33, 2, 40], "11-14": [9, 18, 3, 40], "11-15": [19, 3, 27], "11-17": [35, 39, 19, 2], "11-19": [14, 24, 10, 37], "11-21": [10, 35, 14], "11-22": [2, 36, 25], "11-23": [10, 36, 3, 37], "11-25": [37, 36, 4], "11-26": [10, 14, 36], "11-27": [10, 13, 19, 35], "11-28": [6, 28, 25], "11-29": [3, 35], "11-30": [22, 2, 37], "11-31": [2, 33, 27, 18], "11-32": [1, 35, 16], "11-33": [11], "11-34": [2], "11-35": [35], "11-36": [19, 1, 35], "11-37": [2, 36, 37], "11-38": [35, 24], "11-39": [10, 14, 35, 37], "12-1": [8, 10, 29, 40], "12-2": [15, 10, 26, 3], "12-3": [29, 34, 5, 4], "12-4": [13, 14, 10, 7], "12-5": [5, 34, 4, 10], "12-7": [14, 4, 15, 22], "12-8": [7, 2, 35], "12-9": [35, 15, 34, 18], "12-10": [35, 10, 37, 40], "12-11": [34, 15, 10, 14], "12-13": [33, 1, 18, 4], "12-14": [30, 14, 10, 40], "12-15": [14, 26, 9, 25], "12-17": [22, 14, 19, 32], "12-18": [13, 15, 32], "12-20": [2, 6, 34, 14], "12-21": [4, 6, 2], "12-22": [14], "12-23": [35, 29, 3, 5], "12-25": [14, 10, 34, 17], "12-26": [36, 22], "12-27": [10, 40, 16], "12-28": [28, 32, 1], "12-29": [32, 30, 40], "12-30": [22, 1, 2, 35], "12-31": [35, 1], "12-32": [1, 32, 17, 28], "12-33": [32, 15, 26], "12-34": [2, 13, 1], "12-35": [1, 15, 29], "12-36": [16, 29, 1, 28], "12-37": [15, 13, 39], "12-38": [15, 1, 32], "12-39": [17, 26, 34, 10], "13-1": [21, 35, 2, 39], "13-2": [26, 39, 1, 40], "13-3": [13, 15, 1, 28], "13-4": [37], "13-5": [2, 11, 13], "13-6": [39], "13-7": [28, 10, 19, 39], "13-8": [34, 28, 35, 40], "13-9": [33, 15, 28, 18], "13-10": [10, 35, 21, 16], "13-11": [2, 35, 40], "13-12": [22, 1, 18, 4], "13-14": [17, 9, 15], "13-15": [13, 27, 10, 35], "13-16": [39, 3, 35, 23], "13-17": [35, 1, 32], "13-18": [32, 3, 27, 15], "13-19": [13, 19], "13-20": [27, 4, 29, 18], "13-21": [32, 35, 27, 31], "13-22": [14, 2, 39, 6], "13-23": [2, 14, 30, 40], "13-25": [35, 27], "13-26": [15, 32, 35], "13-28": [13], "13-30": [35, 24, 30, 18], "13-31": [35, 40, 27, 39], "13-32": [35, 19], "13-33": [32, 35, 30], "13-34": [2, 35, 10, 16], "13-35": [35, 30, 34, 2], "13-36": [2, 35, 22, 26], "13-37": [35, 22, 39, 23], "13-38": [1, 8, 35], "13-39": [23, 35, 40, 3], "14-1": [1, 8, 40, 15], "14-2": [40, 26, 27, 1], "14-3": [1, 15, 8, 35], "14-4": [15, 14, 28, 26], "14-5": [3, 34, 40, 29], "14-6": [9, 40, 28], "14-7": [10, 15, 14, 7], "14-8": [9, 14, 17, 15], "14-9": [8, 13, 26, 14], "14-10": [10, 18, 3, 14], "14-11": [10, 3, 18, 40], "14-12": [10, 30, 35, 40], "14-13": [13, 17, 35], "14-15": [27, 3, 26], "14-17": [30, 10, 40], "14-18": [35, 19], "14-19": [19, 35, 10], "14-20": [35], "14-21": [10, 26, 35, 28], "14-22": [35], "14-23": [35, 28, 31, 40], "14-25": [29, 3, 28, 10], "14-26": [29, 10, 27], "14-27": [11, 3], "14-28": [3, 27, 16], "14-29": [3, 27], "14-30": [18, 35, 37, 1], "14-31": [15, 35, 22, 2], "14-32": [11, 3, 10, 32], "14-33": [32, 40, 25, 2], "14-34": [27, 11, 3], "14-35": [15, 3, 32], "14-36": [2, 13, 25, 28], "14-37": [27, 3, 15, 40], "14-38": [15], "14-39": [29, 35, 10, 14], "15-1": [19, 5, 34, 31], "15-3": [2, 19, 9], "15-5": [3, 17, 19], "15-7": [10, 2, 19, 30], "15-9": [3, 35, 5], "15-10": [19, 2, 16], "15-11": [19, 3, 27], "15-12": [14, 26, 28, 25], "15-13": [13, 3, 35], "15-14": [27, 3, 10], "15-17": [19, 35, 39], "15-18": [2, 19, 4, 35], "15-19": [28, 6, 35, 18], "15-21": [19, 10, 35, 38], "15-23": [28, 27, 3, 18], "15-24": [10], "15-25": [20, 10, 28, 18], "15-26": [3, 35, 10, 40], "15-27": [11, 2, 13], "15-28": [3], "15-29": [3, 27, 16, 40], "15-30": [22, 15, 33, 28], "15-31": [21, 39, 16, 22], "15-32": [27, 1, 4], "15-33": [12, 27], "15-34": [29, 10, 27], "15-35": [1, 35, 13], "15-36": [10, 4, 29, 15], "15-37": [19, 29, 39, 35], "15-38": [6, 10], "15-39": [35, 17, 14, 19], "16-2": [6, 27, 19, 16], "16-4": [1, 40, 35], "16-17": [19, 18, 36, 40], "16-23": [27, 16, 18, 38], "16-25": [10], "16-26": [28, 20, 10, 16], "16-27": [3, 35, 31], "16-28": [34, 27, 6, 40], "16-29": [10, 26, 24], "16-30": [17, 1, 40, 33], "16-31": [22], "16-32": [35, 10], "16-33": [1], "16-34": [1], "16-35": [2], "16-37": [25, 34, 6, 35], "16-38": [1], "16-39": [20, 10, 16, 38], "17-1": [36, 22, 6, 38], "17-2": [22, 35, 32], "17-3": [15, 19, 9], "17-4": [15, 19, 9], "17-5": [3, 35, 39, 18], "17-6": [35, 38], "17-7": [34, 39, 40, 18], "17-8": [35, 6, 4], "17-9": [2, 28, 36, 30], "17-10": [35, 10, 3, 21], "17-11": [35, 39, 19, 2], "17-12": [14, 22, 19, 32], "17-13": [1, 35, 32], "17-14": [10, 30, 22, 40], "17-15": [19, 13, 39], "17-16": [19, 18, 36, 40], "17-18": [32, 30, 21, 16], "17-19": [19, 15, 3, 17], "17-21": [2, 14, 17, 25], "17-22": [21, 17, 35, 38], "17-23": [21, 36, 29, 31], "17-25": [35, 28, 21, 18], "17-26": [3, 17, 30, 39], "17-27": [19, 35, 3, 10], "17-28": [32, 19, 24], "17-29": [24], "17-30": [22, 33, 35, 2], "17-31": [22, 35, 2, 24], "17-32": [26, 27], "17-33": [26, 27], "17-34": [4, 10, 16], "17-35": [2, 18, 27], "17-36": [2, 17, 16], "17-37": [3, 27, 35, 31], "17-38": [26, 2, 19, 16], "17-39": [15, 28, 35], "18-1": [19, 1, 32], "18-2": [2, 35, 32], "18-3": [19, 32, 16], "18-5": [19, 32, 26], "18-6": [2, 13, 10], "18-7": [10, 13, 19], "18-8": [26, 19, 6], "18-12": [32, 30], "18-13": [32, 3, 27], "18-14": [35, 19], "18-15": [2, 19, 6], "18-17": [32, 35, 19], "18-19": [32, 1, 19], "18-20": [32, 35, 1, 15], "18-21": [32], "18-22": [13, 16, 1, 6], "18-23": [13, 1], "18-24": [1, 6], "18-26": [3, 32], "18-27": [11, 15, 32], "18-28": [3, 32], "18-29": [15, 19], "18-30": [35, 19, 32, 39], "18-31": [19, 35, 28, 26], "18-32": [28, 26, 19], "18-33": [15, 17, 13, 16], "18-34": [15, 1, 19], "18-35": [6, 32, 13], "18-36": [32, 15], "18-37": [2, 26, 10], "18-38": [2, 25, 16], "18-39": [2, 26, 10, 34], "19-1": [12, 18, 28, 31], "19-3": [12, 28], "19-5": [15, 19, 25], "19-7": [35, 13, 18], "19-9": [8, 35, 35], "19-10": [16, 26, 21, 2], "19-11": [23, 14, 25], "19-12": [12, 2, 29], "19-13": [19, 13, 17, 24], "19-14": [5, 19, 9, 35], "19-15": [28, 35, 6, 18], "19-17": [19, 24, 3, 14], "19-18": [2, 15, 19], "19-21": [6, 19, 37, 18], "19-22": [12, 22, 15, 24], "19-23": [35, 24, 18, 5], "19-25": [35, 38, 19, 18], "19-26": [34, 23, 16, 18], "19-27": [19, 21, 11, 27], "19-28": [3, 1, 32], "19-30": [1, 35, 6, 27], "19-31": [2, 35, 6], "19-32": [28, 26, 30], "19-33": [19, 35], "19-34": [1, 15, 17, 28], "19-35": [15, 17, 13, 16], "19-36": [2, 29, 27, 28], "19-37": [35, 38], "19-38": [32, 2], "19-39": [12, 28, 35], "20-2": [19, 9, 6, 27], "20-10": [36, 37], "20-13": [27, 4, 29, 18], "20-14": [35], "20-25": [10, 35, 5], "20-27": [10, 36, 23], "20-30": [10, 2, 22, 37], "20-31": [19, 22, 18], "20-33": [1, 4], "20-35": [19, 35, 16, 25], "20-39": [1, 6], "21-1": [8, 36, 38, 31], "21-2": [19, 26, 17, 27], "21-3": [1, 10, 35, 37], "21-5": [19, 38], "21-6": [17, 32, 13, 38], "21-7": [35, 6, 38], "21-8": [30, 6, 25], "21-9": [15, 35, 2], "21-10": [26, 2, 36, 35], "21-11": [22, 10, 35], "21-12": [29, 14, 2, 40], "21-13": [35, 32, 15, 31], "21-14": [26, 10, 28], "21-15": [19, 35, 10, 38], "21-16": [16], "21-17": [2, 14, 17, 25], "21-18": [16, 6, 19], "21-19": [16, 6, 19, 37], "21-22": [10, 35, 38], "21-23": [28, 27, 18, 38], "21-24": [10, 19], "21-25": [35, 20, 10, 6], "21-26": [4, 34, 19], "21-27": [19, 24, 26, 31], "21-28": [32, 15, 2], "21-29": [32, 2], "21-30": [19, 22, 31, 2], "21-31": [2, 35, 18], "21-32": [26, 10, 34], "21-33": [26, 35, 10], "21-34": [35, 2, 10, 34], "21-35": [19, 17, 34], "21-36": [20, 19, 30, 34], "21-37": [19, 35, 16], "21-38": [28, 2, 17], "21-39": [28, 35, 34], "22-1": [15, 6, 19, 28], "22-2": [19, 6, 18, 9], "22-3": [7, 2, 6, 13], "22-4": [6, 38, 7], "22-5": [15, 26, 17, 30], "22-6": [17, 7, 30, 18], "22-7": [7, 18, 23], "22-8": [7], "22-9": [16, 35, 38], "22-10": [36, 38], "22-13": [14, 2, 39, 6], "22-14": [26], "22-17": [19, 38, 7], "22-18": [1, 13, 32, 15], "22-21": [3, 38], "22-23": [35, 27, 2, 37], "22-24": [19, 10], "22-25": [10, 18, 32, 7], "22-26": [7, 18, 25], "22-27": [11, 10, 35], "22-28": [32], "22-30": [21, 22, 35, 2], "22-31": [21, 35, 2, 22], "22-32": [35, 32, 1], "22-33": [2, 19], "22-34": [7, 23], "22-35": [35, 3, 15, 23], "22-36": [2], "22-37": [28, 10], "22-38": [10, 18, 32, 39], "22-39": [28, 10, 29, 35], "23-1": [35, 6, 23, 40], "23-2": [35, 6, 22, 32], "23-3": [14, 29, 10, 39], "23-4": [10, 28, 24], "23-5": [35, 2, 10, 31], "23-6": [10, 18, 39, 31], "23-7": [1, 29, 30, 36], "23-8": [3, 39, 18, 31], "23-9": [10, 13, 28, 38], "23-10": [14, 15, 18, 40], "23-11": [3, 36, 37, 10], "23-12": [29, 35, 3, 5], "23-13": [2, 14, 30, 40], "23-14": [35, 28, 31, 40], "23-15": [28, 27, 3, 18], "23-16": [27, 16, 18, 38], "23-17": [21, 36, 39, 31], "23-18": [1, 6, 13], "23-19": [35, 18, 24, 5], "23-20": [28, 27, 12, 31], "23-21": [28, 27, 18, 38], "23-22": [35, 27, 2, 31], "23-25": [15, 18, 35, 10], "23-26": [6, 3, 10, 24], "23-27": [10, 29, 39, 35], "23-28": [16, 34, 31, 28], "23-29": [35, 10, 24, 31], "23-30": [33, 22, 30, 40], "23-31": [10, 1, 34, 29], "23-32": [15, 34, 33], "23-33": [32, 28, 2, 24], "23-34": [2, 35, 34, 27], "23-35": [15, 10, 2], "23-36": [35, 10, 28, 24], "23-37": [35, 18, 10, 13], "23-38": [35, 10, 18], "23-39": [28, 35, 10, 23], "24-1": [10, 24, 35], "24-2": [10, 35, 5], "24-3": [1, 26], "24-4": [26], "24-5": [30, 26], "24-6": [30, 16], "24-7": [2, 22], "24-8": [26, 32], "24-15": [10], "24-18": [19], "24-25": [24, 26, 28, 32], "24-26": [24, 28, 35], "24-27": [10, 28, 23], "24-30": [22, 10, 1], "24-31": [10, 21, 22], "24-32": [32], "24-33": [27, 22], "25-1": [10, 20, 37, 35], "25-2": [10, 20, 26, 5], "25-3": [15, 2, 29], "25-4": [30, 24, 14, 5], "25-5": [26, 4, 5, 16], "25-6": [10, 35, 17, 4], "25-7": [2, 5, 34, 10], "25-8": [35, 16, 32, 18], "25-10": [10, 37, 36, 5], "25-11": [37, 36, 4], "25-12": [4, 10, 34, 17], "25-13": [35, 3, 22, 5], "25-14": [29, 3, 28, 18], "25-15": [20, 10, 28, 18], "25-16": [28, 20, 10, 16], "25-17": [35, 29, 21, 18], "25-18": [1, 19, 26, 17], "25-19": [35, 38, 19, 18], "25-20": [1], "25-21": [35, 20, 10, 6], "25-22": [10, 5, 18, 32], "25-23": [35, 18, 10, 39], "25-24": [24, 26, 28, 32], "25-26": [35, 38, 18, 16], "25-27": [10, 30, 4], "25-28": [24, 34, 28, 32], "25-29": [24, 26, 28, 18], "25-30": [35, 18, 34], "25-31": [35, 22, 18, 39], "25-32": [35, 28, 34, 4], "25-33": [4, 28, 10, 34], "25-34": [32, 1, 10], "25-35": [35, 28], "25-36": [6, 29], "25-37": [18, 28, 32, 10], "25-38": [24, 28, 35, 30], "26-1": [35, 6, 18, 31], "26-2": [27, 26, 18, 35], "26-3": [29, 14, 35, 18], "26-4": [15, 14, 29], "26-5": [2, 18, 40, 4], "26-6": [15, 20, 29], "26-7": [35, 29, 34, 28], "26-8": [35, 14, 3], "26-9": [10, 36, 14, 3], "26-10": [35, 14], "26-11": [15, 2, 17, 40], "26-12": [14, 35, 34, 10], "26-13": [3, 35, 10, 40], "26-14": [3, 35, 31], "26-15": [3, 17, 39], "26-16": [34, 29, 16, 18], "26-17": [3, 35, 31], "26-18": [3, 17, 30, 39], "26-19": [34, 29, 16, 18], "26-20": [3, 35, 31], "26-21": [35], "26-22": [7, 18, 25], "26-23": [6, 3, 10, 24], "26-24": [24, 28, 35], "26-25": [35, 38, 18, 16], "26-27": [18, 3, 28, 40], "26-28": [13, 2, 28], "26-29": [33, 30], "26-30": [35, 33, 29, 31], "26-31": [3, 35, 40, 39], "26-32": [29, 1, 35, 27], "26-33": [35, 29, 25, 10], "26-34": [2, 32, 10, 25], "26-35": [15, 3, 29], "26-36": [3, 13, 27, 10], "26-37": [3, 27, 29, 18], "26-38": [8, 35], "26-39": [13, 29, 3, 27], "27-1": [3, 8, 10, 40], "27-2": [3, 10, 8, 28], "27-3": [15, 9, 14, 4], "27-4": [15, 29, 28, 11], "27-5": [17, 10, 14, 16], "27-6": [32, 35, 40, 4], "27-7": [3, 10, 14, 24], "27-8": [2, 35, 24], "27-9": [21, 35, 11, 28], "27-10": [8, 28, 10, 3], "27-11": [10, 24, 35, 19], "27-12": [35, 1, 16, 11], "27-13": [11, 28], "27-14": [2, 35, 3, 25], "27-15": [34, 27, 6, 40], "27-16": [3, 35, 10], "27-17": [11, 32, 13], "27-18": [21, 11, 27, 19], "27-19": [36, 23], "27-20": [21, 11, 26, 31], "27-21": [10, 11, 35], "27-22": [10, 35, 29, 39], "27-23": [10, 28], "27-24": [10, 30, 4], "27-25": [21, 28, 40, 3], "27-26": [32, 3, 11, 23], "27-28": [11, 32, 1], "27-29": [27, 35, 2, 40], "27-30": [35, 2, 40, 26], "27-32": [27, 17, 40], "27-33": [1, 11], "27-34": [13, 35, 8, 24], "27-35": [13, 35, 1], "27-36": [27, 40, 28], "27-37": [11, 13, 27], "27-38": [1, 35, 29, 38], "27-39": [1, 35, 29, 38], "28-1": [32, 35, 26, 28], "28-2": [28, 35, 25, 26], "28-3": [28, 26, 5, 16], "28-4": [32, 28, 3, 16], "28-5": [26, 28, 32, 3], "28-6": [26, 28, 32, 3], "28-7": [32, 13, 6], "28-9": [28, 13, 32, 24], "28-10": [32, 2], "28-11": [6, 28, 32], "28-12": [6, 28, 32], "28-13": [32, 35, 13], "28-14": [28, 6, 32], "28-15": [28, 6, 32], "28-16": [10, 26, 24], "28-17": [6, 19, 28, 24], "28-18": [6, 1, 32], "28-19": [3, 6, 32], "28-21": [3, 6, 32], "28-22": [26, 32, 27], "28-23": [10, 16, 31, 28], "28-25": [24, 34, 28, 32], "28-26": [2, 6, 32], "28-27": [5, 11, 1, 23], "28-30": [28, 24, 22, 26], "28-31": [3, 33, 39, 10], "28-32": [6, 35, 25, 18], "28-33": [1, 13, 17, 34], "28-34": [1, 32, 13, 11], "28-35": [13, 35, 2], "28-36": [27, 35, 10, 34], "28-37": [26, 24, 32, 28], "28-38": [28, 2, 10, 34], "28-39": [10, 34, 28, 32], "29-1": [28, 32, 13, 18], "29-2": [28, 35, 27, 9], "29-3": [10, 28, 29, 37], "29-4": [2, 32, 10], "29-5": [28, 33, 29, 32], "29-6": [2, 29, 18, 36], "29-7": [32, 28, 2], "29-8": [25, 10, 35], "29-9": [10, 28, 32], "29-10": [28, 19, 34, 36], "29-11": [3, 35], "29-12": [32, 30, 40], "29-13": [30, 18], "29-14": [3, 27], "29-15": [3, 27, 40], "29-17": [19, 26], "29-18": [3, 32], "29-19": [32, 2], "29-21": [32, 2], "29-22": [13, 32, 2], "29-23": [35, 31, 10, 24], "29-25": [32, 26, 28, 18], "29-26": [32, 30], "29-27": [11, 32, 1], "29-28": [26, 28, 10, 36], "29-30": [26, 28, 10, 18], "29-31": [4, 17, 34, 26], "29-33": [1, 32, 35, 23], "29-34": [25, 10], "29-36": [26, 2, 18], "29-38": [26, 28, 18, 23], "29-39": [10, 18, 32, 39], "30-1": [22, 21, 27, 39], "30-2": [2, 22, 13, 24], "30-3": [17, 1, 39, 4], "30-4": [1, 18], "30-5": [22, 1, 33, 28], "30-6": [27, 2, 39, 35], "30-7": [22, 23, 37, 35], "30-8": [34, 39, 19, 27], "30-9": [21, 22, 35, 28], "30-10": [13, 35, 39, 18], "30-11": [22, 2, 37], "30-12": [22, 1, 3, 35], "30-13": [35, 24, 30, 18], "30-14": [18, 35, 37, 1], "30-15": [22, 15, 33, 28], "30-16": [17, 1, 40, 33], "30-17": [22, 33, 35, 2], "30-18": [1, 19, 32, 13], "30-19": [1, 24, 6, 27], "30-20": [10, 2, 22, 37], "30-21": [19, 22, 31, 2], "30-22": [21, 22, 35, 2], "30-23": [33, 22, 19, 40], "30-24": [22, 10, 2], "30-25": [35, 18, 34], "30-26": [35, 33, 29, 31], "30-27": [27, 24, 2, 40], "30-28": [28, 33, 23, 26], "30-29": [26, 28, 10, 18], "30-32": [24, 35, 2], "30-33": [2, 25, 28, 39], "30-34": [35, 10, 2], "30-35": [35, 11, 22, 31], "30-36": [22, 19, 29, 40], "30-37": [22, 19, 29, 40], "30-38": [33, 3, 34], "30-39": [22, 35, 13, 24], "31-1": [19, 22, 15, 39], "31-2": [35, 22, 1, 39], "31-3": [17, 15, 16, 22], "31-5": [17, 2, 18, 39], "31-6": [22, 1, 40], "31-7": [17, 2, 40], "31-8": [30, 18, 35, 4], "31-9": [35, 28, 3, 23], "31-10": [35, 28, 1, 40], "31-11": [2, 33, 27, 18], "31-12": [35, 1], "31-13": [35, 40, 27, 39], "31-14": [15, 35, 22, 2], "31-15": [15, 22, 33, 31], "31-16": [21, 39, 16, 22], "31-17": [22, 35, 2, 24], "31-18": [19, 24, 39, 32], "31-19": [2, 35, 6], "31-20": [19, 22, 18], "31-21": [2, 35, 18], "31-22": [21, 35, 2, 22], "31-23": [10, 1, 34], "31-24": [10, 21, 29], "31-25": [1, 22], "31-26": [3, 24, 39, 1], "31-27": [24, 2, 40, 39], "31-28": [3, 33, 26], "31-29": [4, 17, 34, 26], "31-36": [19, 1, 31], "31-37": [2, 21, 27, 1], "31-38": [2], "31-39": [22, 35, 18, 39], "32-1": [28, 29, 15, 16], "32-2": [1, 27, 36, 13], "32-3": [1, 29, 13, 17], "32-4": [15, 17, 27], "32-5": [13, 1, 26, 12], "32-6": [16, 40], "32-7": [13, 29, 1, 40], "32-8": [35], "32-9": [35, 13, 8, 1], "32-10": [35, 12], "32-11": [35, 19, 1, 37], "32-12": [1, 28, 13, 27], "32-13": [11, 13, 1], "32-14": [1, 3, 10, 32], "32-15": [27, 1, 4], "32-16": [35, 16], "32-17": [27, 26, 18], "32-18": [28, 24, 27, 1], "32-19": [28, 26, 27, 1], "32-20": [1, 4], "32-21": [27, 1, 12, 24], "32-22": [19, 35], "32-23": [15, 34, 33], "32-24": [32, 24, 18, 16], "32-25": [35, 28, 34, 4], "32-26": [35, 23, 1, 24], "32-27": [1, 35, 12, 18], "32-28": [1, 26, 13], "32-29": [1, 13], "32-30": [24, 2], "32-31": [2, 5, 13, 16], "32-33": [2, 5, 12], "32-34": [35, 1, 11, 9], "32-35": [2, 13, 15], "32-36": [27, 26, 1], "32-37": [6, 28, 11, 1], "32-38": [8, 28, 1], "32-39": [35, 1, 10, 28], "33-1": [25, 2, 13, 15], "33-2": [6, 13, 1, 25], "33-3": [1, 17, 13, 12], "33-5": [1, 17, 13, 16], "33-6": [18, 16, 15, 39], "33-7": [1, 16, 35, 15], "33-8": [4, 18, 39, 31], "33-9": [18, 13, 34], "33-10": [28, 13, 35], "33-11": [2, 32, 12], "33-12": [15, 34, 29, 28], "33-13": [32, 35, 30], "33-14": [32, 40, 3, 28], "33-15": [29, 3, 8, 25], "33-16": [1, 16, 25], "33-17": [26, 27, 13], "33-18": [13, 17, 1, 24], "33-19": [1, 13, 24], "33-21": [35, 34, 2, 10], "33-22": [2, 19, 13], "33-23": [28, 32, 2, 24], "33-24": [4, 10, 27, 22], "33-25": [4, 28, 10, 34], "33-26": [12, 35], "33-27": [17, 27, 8, 40], "33-28": [25, 13, 2, 34], "33-29": [1, 32, 35, 23], "33-30": [2, 25, 28, 39], "33-32": [2, 5, 12], "33-34": [12, 26, 1, 32], "33-35": [15, 34, 1, 16], "33-36": [32, 26, 12, 17], "33-38": [1, 34, 12, 3], "33-39": [15, 1, 28], "34-1": [2, 27, 35, 11], "34-2": [2, 27, 35, 11], "34-3": [1, 28, 10, 25], "34-4": [3, 18, 31], "34-5": [15, 13, 32], "34-6": [16, 25], "34-7": [25, 2, 35, 11], "34-8": [1], "34-9": [34, 9], "34-10": [1, 11, 10], "34-11": [13], "34-12": [1, 13, 2, 4], "34-13": [2, 35], "34-14": [11, 1, 2, 9], "34-15": [11, 29, 28, 27], "34-16": [1], "34-17": [4, 10], "34-18": [15, 1, 13], "34-19": [15, 1, 28, 16], "34-21": [15, 10, 32, 2], "34-22": [15, 1, 32, 19], "34-23": [2, 35, 34, 27], "34-25": [32, 1, 10, 25], "34-26": [2, 28, 10, 25], "34-27": [11, 10, 1, 16], "34-28": [10, 2, 13], "34-29": [25, 10], "34-30": [35, 10, 2, 16], "34-32": [1, 35, 11, 10], "34-33": [1, 12, 26, 15], "34-35": [7, 1, 4, 16], "34-36": [35, 1, 13, 11], "34-38": [34, 35, 7, 13], "34-39": [1, 32, 10], "35-1": [1, 6, 15, 8], "35-2": [19, 15, 29, 16], "35-3": [35, 1, 29, 2], "35-4": [1, 35, 16], "35-5": [35, 30, 29, 7], "35-6": [15, 16], "35-7": [15, 35, 29], "35-9": [35, 10, 14], "35-10": [15, 17, 20], "35-11": [35, 16], "35-12": [15, 37, 1, 8], "35-13": [35, 30, 14], "35-14": [35, 3, 32, 6], "35-15": [13, 1, 35], "35-16": [2, 16], "35-17": [27, 2, 3, 35], "35-18": [6, 22, 26, 1], "35-19": [19, 35, 29, 13], "35-21": [19, 1, 29], "35-22": [18, 15, 1], "35-23": [15, 10, 2, 13], "35-25": [35, 28], "35-26": [3, 35, 15], "35-27": [35, 13, 8, 24], "35-28": [35, 5, 1, 10], "35-30": [35, 11, 32, 31], "35-32": [1, 13, 31], "35-33": [15, 34, 1, 16], "35-34": [1, 16, 7, 4], "35-36": [15, 29, 37, 28], "35-37": [1], "35-38": [27, 34, 35], "35-39": [35, 28, 6, 37], "36-1": [26, 30, 34, 36], "36-2": [2, 26, 35, 39], "36-3": [1, 19, 26, 24], "36-4": [26], "36-5": [14, 1, 13, 16], "36-6": [6, 36], "36-7": [34, 26, 6], "36-8": [1, 16], "36-9": [34, 10, 28], "36-10": [26, 16], "36-11": [19, 1, 35], "36-12": [29, 13, 28, 15], "36-13": [2, 22, 17, 19], "36-14": [2, 13, 28], "36-15": [10, 4, 28, 15], "36-17": [2, 17, 13], "36-18": [24, 17, 13], "36-19": [27, 2, 29, 28], "36-21": [20, 19, 30, 34], "36-22": [10, 35, 13, 2], "36-23": [35, 10, 28, 24], "36-24": [30, 26], "36-25": [6, 29], "36-26": [13, 3, 27, 10], "36-27": [13, 35, 1], "36-28": [2, 26, 10, 34], "36-29": [26, 24, 32], "36-30": [22, 19, 29, 40], "36-31": [19, 1], "36-32": [27, 26, 1, 13], "36-33": [27, 9, 26, 24], "36-34": [1, 13], "36-35": [29, 15, 28, 37], "36-37": [15, 10, 37, 28], "36-38": [15, 1, 24], "36-39": [12, 17, 28], "37-1": [27, 26, 28, 13], "37-2": [6, 13, 28, 1], "37-3": [16, 17, 26, 24], "37-4": [26], "37-5": [2, 13, 18, 17], "37-6": [2, 39, 30, 16], "37-7": [29, 1, 4, 16], "37-8": [2, 18, 26, 31], "37-9": [3, 4, 16, 35], "37-10": [36, 28, 40, 19], "37-11": [35, 36, 37, 32], "37-12": [27, 13, 1, 39], "37-13": [11, 22, 39, 30], "37-14": [27, 3, 15, 28], "37-15": [19, 29, 39, 25], "37-16": [25, 34, 6, 35], "37-17": [3, 27, 35, 16], "37-18": [2, 24, 26], "37-19": [35, 38], "37-20": [19, 35, 16], "37-21": [19, 1, 16, 10], "37-22": [35, 3, 15, 19], "37-23": [1, 18, 10, 24], "37-24": [35, 33, 27, 22], "37-25": [18, 28, 32, 9], "37-26": [3, 27, 29, 18], "37-27": [27, 40, 28, 8], "37-28": [26, 24, 32, 28], "37-30": [22, 19, 29, 28], "37-31": [2, 21], "37-32": [5, 28, 11, 29], "37-33": [2, 5], "37-34": [12, 26], "37-35": [1, 15], "37-36": [15, 10, 37, 28], "37-38": [34, 21], "37-39": [35, 18], "38-1": [28, 26, 18, 35], "38-2": [28, 26, 35, 10], "38-3": [14, 13, 28, 17], "38-4": [23], "38-5": [17, 14, 13], "38-7": [35, 13, 16], "38-9": [28, 10], "38-10": [2, 35], "38-11": [13, 35], "38-12": [15, 32, 1, 13], "38-13": [18, 1], "38-14": [25, 13], "38-15": [6, 9], "38-17": [26, 2, 19], "38-19": [8, 32, 19], "38-20": [2, 32, 13], "38-21": [28, 2, 27], "38-22": [23, 28], "38-23": [35, 10, 18, 5], "38-24": [35, 33], "38-25": [24, 28, 35, 30], "38-26": [35, 13], "38-27": [11, 27, 32], "38-28": [28, 26, 10, 34], "38-29": [28, 26, 18, 23], "38-30": [2, 33], "38-31": [2], "38-32": [1, 26, 13], "38-33": [1, 12, 34, 3], "38-34": [1, 35, 13], "38-35": [27, 4, 1, 35], "38-36": [15, 24, 10], "38-37": [34, 27, 25], "38-39": [5, 12, 35, 26], "39-1": [35, 26, 24, 37], "39-2": [28, 27, 15, 3], "39-3": [18, 4, 28, 38], "39-4": [30, 7, 14, 26], "39-5": [10, 26, 34, 31], "39-6": [10, 35, 17, 7], "39-7": [2, 6, 34, 10], "39-8": [35, 37, 10, 2], "39-10": [28, 15, 10, 36], "39-11": [10, 37, 14], "39-12": [14, 10, 34, 40], "39-13": [35, 3, 22, 39], "39-14": [29, 28, 10, 18], "39-15": [35, 10, 2, 18], "39-16": [20, 10, 16, 38], "39-17": [35, 21, 28, 10], "39-18": [26, 17, 19, 1], "39-19": [35, 10, 38, 19], "39-20": [1], "39-21": [35, 20, 10], "39-22": [28, 10, 29, 35], "39-23": [28, 10, 35, 23], "39-24": [13, 15, 23], "39-26": [35, 38], "39-27": [1, 35, 10, 38], "39-28": [1, 10, 34, 28], "39-29": [18, 10, 32, 1], "39-30": [22, 35, 13, 24], "39-31": [35, 22, 18, 39], "39-32": [35, 28, 2, 24], "39-33": [1, 28, 7, 10], "39-34": [1, 32, 10, 25], "39-35": [1, 35, 28, 37], "39-36": [12, 17, 28, 24], "39-37": [35, 18, 27, 2], "39-38": [5, 12, 35, 26]}}</script>
 
 <!--
@@ -532,7 +530,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
 <script type="application/json" id="data-ejemplos">{
  "meta": {
   "titulo": "Ejemplos de aplicación TRIZ en diseño mecánico",
-  "version": "1.0",
+  "version": "1.1",
   "fecha": "2026-09-16",
   "descripcion": "Bloque de datos independiente del motor de la matriz. Cada ejemplo enlaza una contradicción técnica real con los principios inventivos que la matriz de Altshuller devuelve, y traduce cada principio a una acción concreta de diseño. Editable sin tocar la lógica de la aplicación.",
   "esquema": {
@@ -544,9 +542,10 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "contradiccion": "enunciado explícito de la contradicción técnica",
    "mejora": "número de parámetro TRIZ que se desea mejorar (1-39)",
    "empeora": "número de parámetro TRIZ que se deteriora (1-39)",
-   "principios": "lista de objetos {n, accion} donde n es el principio inventivo (1-40) y accion su traducción al caso",
+   "principios": "lista de objetos {n, accion, enMatriz} donde n es el principio inventivo (1-40), accion su traducción al caso y enMatriz indica si n aparece directamente en la celda mejora-empeora de la matriz",
    "resultado": "solución de diseño resultante",
-   "notas": "advertencias, verificaciones o normas aplicables"
+   "notas": "advertencias, verificaciones o normas aplicables",
+   "dominioN": "índice del dominio canónico en el catálogo 40×40 (1-40)"
   }
  },
  "ejemplos": [
@@ -554,6 +553,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 1,
    "titulo": "Aligerar un eje de transmisión sin perder resistencia",
    "dominio": "Ejes y árboles",
+   "dominioN": 3,
    "nivel": "básico",
    "contexto": "Un eje intermedio de una caja reductora resulta excesivamente pesado, lo que incrementa la inercia rotacional y desplaza las velocidades críticas hacia el rango operativo. La reducción directa de diámetro compromete la resistencia a torsión y flexión.",
    "contradiccion": "Reducir la masa del eje deteriora su capacidad resistente.",
@@ -562,19 +562,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 1,
-     "accion": "Ejecutar el eje hueco: la masa se retira del núcleo, donde la contribución al momento polar de inercia es mínima."
+     "accion": "Ejecutar el eje hueco: la masa se retira del núcleo, donde la contribución al momento polar de inercia es mínima.",
+     "enMatriz": false
     },
     {
      "n": 8,
-     "accion": "Redistribuir la masa restante hacia las zonas de mayor solicitación mediante escalonamientos calculados."
+     "accion": "Redistribuir la masa restante hacia las zonas de mayor solicitación mediante escalonamientos calculados.",
+     "enMatriz": false
     },
     {
      "n": 40,
-     "accion": "Evaluar un eje híbrido con núcleo de aleación ligera y camisa de acero en las zonas de asiento de rodamientos."
+     "accion": "Evaluar un eje híbrido con núcleo de aleación ligera y camisa de acero en las zonas de asiento de rodamientos.",
+     "enMatriz": true
     },
     {
      "n": 15,
-     "accion": "Variar la sección transversal a lo largo del eje siguiendo el diagrama de momento torsor real, en lugar de mantener un diámetro constante."
+     "accion": "Variar la sección transversal a lo largo del eje siguiendo el diagrama de momento torsor real, en lugar de mantener un diámetro constante.",
+     "enMatriz": false
     }
    ],
    "resultado": "Eje hueco de sección variable con escalonamientos en los apoyos, que conserva más del 90 % de la rigidez torsional con una reducción de masa significativa.",
@@ -584,6 +588,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 2,
    "titulo": "Aumentar la potencia transmitida sin agrandar la carcasa",
    "dominio": "Cajas reductoras",
+   "dominioN": 8,
    "nivel": "intermedio",
    "contexto": "Se requiere elevar la potencia de una transmisión existente conservando la envolvente de montaje, ya que la bancada y las interfaces de acoplamiento no pueden modificarse.",
    "contradiccion": "Elevar la potencia exige mayor tamaño de los elementos rodantes y dentados, lo que incrementa el volumen de la unidad.",
@@ -592,19 +597,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 35,
-     "accion": "Modificar el estado del material: nitrurar o cementar los flancos de diente para elevar la tensión de contacto admisible sin variar la geometría."
+     "accion": "Modificar el estado del material: nitrurar o cementar los flancos de diente para elevar la tensión de contacto admisible sin variar la geometría.",
+     "enMatriz": true
     },
     {
      "n": 6,
-     "accion": "Integrar funciones en la carcasa, eliminando piezas auxiliares que ocupan volumen interno."
+     "accion": "Integrar funciones en la carcasa, eliminando piezas auxiliares que ocupan volumen interno.",
+     "enMatriz": true
     },
     {
      "n": 13,
-     "accion": "Invertir la disposición del tren: pasar de ejes paralelos escalonados a una configuración epicicloidal que concentra el par en un volumen menor."
+     "accion": "Invertir la disposición del tren: pasar de ejes paralelos escalonados a una configuración epicicloidal que concentra el par en un volumen menor.",
+     "enMatriz": false
     },
     {
      "n": 18,
-     "accion": "Emplear una geometría que distribuya el engrane de forma continua, como el dentado helicoidal, aumentando el grado de recubrimiento."
+     "accion": "Emplear una geometría que distribuya el engrane de forma continua, como el dentado helicoidal, aumentando el grado de recubrimiento.",
+     "enMatriz": false
     }
    ],
    "resultado": "Tren con dentado helicoidal de flancos endurecidos y carcasa con funciones integradas, capaz de transmitir mayor potencia en la misma envolvente.",
@@ -614,6 +623,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 3,
    "titulo": "Estabilizar dinámicamente una carcasa sin incrementar su peso",
    "dominio": "Carcasas y estructuras",
+   "dominioN": 8,
    "nivel": "avanzado",
    "contexto": "Una carcasa de fundición presenta modos propios próximos a las frecuencias de excitación del tren de engranajes. El engrosamiento uniforme de paredes desplaza los modos, pero penaliza la masa y el costo de material.",
    "contradiccion": "Mejorar la estabilidad dinámica exige mayor rigidez, lo que tradicionalmente se obtiene aumentando el espesor y, con ello, la masa.",
@@ -622,19 +632,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 3,
-     "accion": "Aplicar calidad local: nervar únicamente las zonas de mayor amplitud modal identificadas en el análisis de formas modales, dejando el resto en espesor mínimo."
+     "accion": "Aplicar calidad local: nervar únicamente las zonas de mayor amplitud modal identificadas en el análisis de formas modales, dejando el resto en espesor mínimo.",
+     "enMatriz": false
     },
     {
      "n": 17,
-     "accion": "Disponer las nervaduras en dos direcciones y en planos distintos, elevando la rigidez sin engrosar la pared base."
+     "accion": "Disponer las nervaduras en dos direcciones y en planos distintos, elevando la rigidez sin engrosar la pared base.",
+     "enMatriz": false
     },
     {
      "n": 4,
-     "accion": "Romper la simetría de las tapas para separar modos degenerados que aparecen agrupados en estructuras simétricas."
+     "accion": "Romper la simetría de las tapas para separar modos degenerados que aparecen agrupados en estructuras simétricas.",
+     "enMatriz": false
     },
     {
      "n": 40,
-     "accion": "Incorporar una capa de material amortiguante restringido en las superficies planas de mayor respuesta."
+     "accion": "Incorporar una capa de material amortiguante restringido en las superficies planas de mayor respuesta.",
+     "enMatriz": false
     }
    ],
    "resultado": "Carcasa nervada selectivamente, con rigidez específica superior y modos propios desplazados fuera de la banda de excitación, sin incremento neto de masa.",
@@ -644,6 +658,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 4,
    "titulo": "Elevar la velocidad de giro sin acelerar el desgaste",
    "dominio": "Rodamientos y apoyos",
+   "dominioN": 4,
    "nivel": "intermedio",
    "contexto": "Un eje de entrada debe operar a mayor régimen para aumentar la potencia específica, pero el incremento de velocidad eleva la temperatura del rodamiento y acelera la degradación del lubricante.",
    "contradiccion": "Aumentar la velocidad deteriora la vida útil por efectos térmicos y tribológicos.",
@@ -652,19 +667,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 1,
-     "accion": "Fraccionar la película lubricante mediante ranurado dirigido que renueva el fluido en la zona de contacto."
+     "accion": "Fraccionar la película lubricante mediante ranurado dirigido que renueva el fluido en la zona de contacto.",
+     "enMatriz": true
     },
     {
      "n": 28,
-     "accion": "Sustituir el apoyo mecánico convencional por un cojinete de película de aire o magnético en los regímenes más altos."
+     "accion": "Sustituir el apoyo mecánico convencional por un cojinete de película de aire o magnético en los regímenes más altos.",
+     "enMatriz": true
     },
     {
      "n": 35,
-     "accion": "Ajustar la viscosidad y los aditivos del lubricante a la nueva condición térmica en lugar de mantener la especificación original."
+     "accion": "Ajustar la viscosidad y los aditivos del lubricante a la nueva condición térmica en lugar de mantener la especificación original.",
+     "enMatriz": true
     },
     {
      "n": 23,
-     "accion": "Introducir realimentación térmica: monitorizar la temperatura del alojamiento y modular el caudal de lubricante."
+     "accion": "Introducir realimentación térmica: monitorizar la temperatura del alojamiento y modular el caudal de lubricante.",
+     "enMatriz": true
     }
    ],
    "resultado": "Apoyo con lubricación forzada y control térmico realimentado, que sostiene el nuevo régimen sin reducir la vida nominal calculada.",
@@ -674,6 +693,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 5,
    "titulo": "Mejorar la precisión de fabricación sin encarecer el proceso",
    "dominio": "Fabricación y tolerancias",
+   "dominioN": 29,
    "nivel": "básico",
    "contexto": "La distancia entre centros de los alojamientos de rodamientos exige una tolerancia estrecha para garantizar el engrane correcto, pero el mecanizado de precisión en la carcasa completa resulta costoso.",
    "contradiccion": "Elevar la precisión dimensional complica y encarece la fabricación.",
@@ -682,19 +702,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 1,
-     "accion": "Segmentar el problema: mecanizar con tolerancia estrecha únicamente los alojamientos, dejando el resto de la carcasa en tolerancia de fundición."
+     "accion": "Segmentar el problema: mecanizar con tolerancia estrecha únicamente los alojamientos, dejando el resto de la carcasa en tolerancia de fundición.",
+     "enMatriz": false
     },
     {
      "n": 10,
-     "accion": "Prever creces de acabado y utillaje de referencia que fije de una sola vez ambos centros en el mismo amarre."
+     "accion": "Prever creces de acabado y utillaje de referencia que fije de una sola vez ambos centros en el mismo amarre.",
+     "enMatriz": false
     },
     {
      "n": 24,
-     "accion": "Emplear casquillos intermediarios rectificados que absorban la desviación del alojamiento en bruto."
+     "accion": "Emplear casquillos intermediarios rectificados que absorban la desviación del alojamiento en bruto.",
+     "enMatriz": false
     },
     {
      "n": 26,
-     "accion": "Verificar mediante modelo o plantilla de control en lugar de metrología completa de cada unidad."
+     "accion": "Verificar mediante modelo o plantilla de control en lugar de metrología completa de cada unidad.",
+     "enMatriz": false
     }
    ],
    "resultado": "Mecanizado localizado en un único amarre con casquillos correctores, que alcanza la tolerancia requerida sin elevar el costo global.",
@@ -704,6 +728,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 6,
    "titulo": "Prolongar la vida del conjunto sin aumentar su tamaño",
    "dominio": "Durabilidad",
+   "dominioN": 1,
    "nivel": "intermedio",
    "contexto": "Se busca extender el intervalo entre mantenimientos de una transmisión sin modificar el envolvente ni la disposición de los apoyos.",
    "contradiccion": "Aumentar la duración de servicio suele exigir componentes de mayor tamaño.",
@@ -712,19 +737,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 6,
-     "accion": "Diseño hueco: alojar el lubricante y los conductos dentro de volúmenes ya existentes en lugar de añadir depósitos externos."
+     "accion": "Diseño hueco: alojar el lubricante y los conductos dentro de volúmenes ya existentes en lugar de añadir depósitos externos.",
+     "enMatriz": false
     },
     {
      "n": 35,
-     "accion": "Endurecer superficialmente las zonas de contacto, elevando la vida sin variar dimensiones nominales."
+     "accion": "Endurecer superficialmente las zonas de contacto, elevando la vida sin variar dimensiones nominales.",
+     "enMatriz": false
     },
     {
      "n": 4,
-     "accion": "Introducir asimetría en la distribución de carga entre apoyos para equilibrar el desgaste."
+     "accion": "Introducir asimetría en la distribución de carga entre apoyos para equilibrar el desgaste.",
+     "enMatriz": false
     },
     {
      "n": 29,
-     "accion": "Sustituir componentes sólidos de amortiguación por elementos neumáticos o hidráulicos de menor volumen."
+     "accion": "Sustituir componentes sólidos de amortiguación por elementos neumáticos o hidráulicos de menor volumen.",
+     "enMatriz": false
     }
    ],
    "resultado": "Conjunto con tratamiento superficial y circuitos de lubricación integrados en la geometría existente.",
@@ -734,6 +763,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 7,
    "titulo": "Reducir pérdidas energéticas sin complicar el mecanismo",
    "dominio": "Eficiencia de transmisiones",
+   "dominioN": 21,
    "nivel": "intermedio",
    "contexto": "El rendimiento de una transmisión resulta inferior al esperado por pérdidas de fricción en engrane y apoyos. Las soluciones activas de reducción de pérdidas añaden componentes y lazos de control.",
    "contradiccion": "Disminuir la pérdida de energía tiende a incrementar la complejidad del dispositivo.",
@@ -742,19 +772,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 2,
-     "accion": "Extraer la fuente de pérdida en lugar de compensarla: reducir el batido de aceite ajustando el nivel y añadiendo deflectores pasivos."
+     "accion": "Extraer la fuente de pérdida en lugar de compensarla: reducir el batido de aceite ajustando el nivel y añadiendo deflectores pasivos.",
+     "enMatriz": true
     },
     {
      "n": 35,
-     "accion": "Cambiar la consistencia del lubricante hacia una viscosidad menor compatible con la carga, reduciendo pérdidas por cizalladura."
+     "accion": "Cambiar la consistencia del lubricante hacia una viscosidad menor compatible con la carga, reduciendo pérdidas por cizalladura.",
+     "enMatriz": false
     },
     {
      "n": 10,
-     "accion": "Aplicar acabado superficial superior en los flancos antes del servicio, reduciendo el rodaje y el coeficiente de fricción inicial."
+     "accion": "Aplicar acabado superficial superior en los flancos antes del servicio, reduciendo el rodaje y el coeficiente de fricción inicial.",
+     "enMatriz": false
     },
     {
      "n": 25,
-     "accion": "Aprovechar el propio giro del eje para bombear el lubricante, eliminando la bomba auxiliar."
+     "accion": "Aprovechar el propio giro del eje para bombear el lubricante, eliminando la bomba auxiliar.",
+     "enMatriz": false
     }
    ],
    "resultado": "Circuito de lubricación pasivo con deflectores y flancos pulidos, que eleva el rendimiento sin incorporar componentes activos.",
@@ -764,6 +798,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 8,
    "titulo": "Adoptar dentado helicoidal aceptando la aparición de empuje axial",
    "dominio": "Engranajes",
+   "dominioN": 1,
    "nivel": "avanzado",
    "contexto": "La sustitución de dentado recto por helicoidal mejora la continuidad del engrane y reduce la excitación dinámica, pero introduce una componente axial de fuerza que el diseño original de apoyos no contempla.",
    "contradiccion": "Mejorar la estabilidad dinámica del engrane genera una fuerza axial perjudicial sobre ejes y rodamientos.",
@@ -772,19 +807,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 4,
-     "accion": "Emplear rodamientos de rodillos cónicos en disposición opuesta, capaces de absorber la carga axial resultante."
+     "accion": "Emplear rodamientos de rodillos cónicos en disposición opuesta, capaces de absorber la carga axial resultante.",
+     "enMatriz": false
     },
     {
      "n": 8,
-     "accion": "Compensar el empuje mediante una segunda hélice de sentido contrario, configuración doble helicoidal o de espiga."
+     "accion": "Compensar el empuje mediante una segunda hélice de sentido contrario, configuración doble helicoidal o de espiga.",
+     "enMatriz": false
     },
     {
      "n": 22,
-     "accion": "Aprovechar el empuje axial como precarga útil sobre los apoyos en lugar de combatirlo íntegramente."
+     "accion": "Aprovechar el empuje axial como precarga útil sobre los apoyos en lugar de combatirlo íntegramente.",
+     "enMatriz": false
     },
     {
      "n": 35,
-     "accion": "Ajustar el ángulo de hélice como parámetro de diseño, buscando el compromiso entre recubrimiento y magnitud del empuje."
+     "accion": "Ajustar el ángulo de hélice como parámetro de diseño, buscando el compromiso entre recubrimiento y magnitud del empuje.",
+     "enMatriz": true
     }
    ],
    "resultado": "Configuración de espiga o disposición de rodamientos cónicos opuestos, que conserva la ventaja dinámica del helicoidal anulando o aprovechando la carga axial.",
@@ -794,6 +833,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 9,
    "titulo": "Simplificar el mantenimiento sin comprometer la confiabilidad",
    "dominio": "Mantenibilidad",
+   "dominioN": 38,
    "nivel": "básico",
    "contexto": "El desmontaje de la unidad para inspección exige retirar el conjunto completo de la bancada, lo que desalienta el mantenimiento preventivo y eleva el tiempo de intervención.",
    "contradiccion": "Facilitar la reparación mediante juntas y accesos adicionales puede reducir la rigidez y la estanqueidad del conjunto.",
@@ -802,19 +842,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 1,
-     "accion": "Partir la carcasa por el plano que contiene los ejes, permitiendo el acceso sin desmontar la bancada."
+     "accion": "Partir la carcasa por el plano que contiene los ejes, permitiendo el acceso sin desmontar la bancada.",
+     "enMatriz": true
     },
     {
      "n": 26,
-     "accion": "Incorporar mirillas o puntos de inspección que permitan diagnosticar sin abrir el conjunto."
+     "accion": "Incorporar mirillas o puntos de inspección que permitan diagnosticar sin abrir el conjunto.",
+     "enMatriz": false
     },
     {
      "n": 23,
-     "accion": "Instalar sensores permanentes de temperatura y vibración que informen del estado sin intervención física."
+     "accion": "Instalar sensores permanentes de temperatura y vibración que informen del estado sin intervención física.",
+     "enMatriz": false
     },
     {
      "n": 27,
-     "accion": "Emplear juntas y sellos económicos de reemplazo sistemático en cada apertura."
+     "accion": "Emplear juntas y sellos económicos de reemplazo sistemático en cada apertura.",
+     "enMatriz": false
     }
    ],
    "resultado": "Carcasa partida con puntos de inspección instrumentados, que reduce el tiempo de intervención manteniendo la estanqueidad mediante sellos de reemplazo programado.",
@@ -824,6 +868,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 10,
    "titulo": "Elevar la productividad del equipo sin sacrificar la precisión",
    "dominio": "Procesos y máquinas",
+   "dominioN": 29,
    "nivel": "intermedio",
    "contexto": "Aumentar la cadencia de trabajo de una máquina incrementa las solicitaciones dinámicas y degrada la exactitud de posicionamiento.",
    "contradiccion": "Mejorar la productividad deteriora la precisión de fabricación alcanzable.",
@@ -832,19 +877,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 18,
-     "accion": "Analizar y evitar la excitación de modos propios de la estructura en las nuevas frecuencias de trabajo."
+     "accion": "Analizar y evitar la excitación de modos propios de la estructura en las nuevas frecuencias de trabajo.",
+     "enMatriz": true
     },
     {
      "n": 10,
-     "accion": "Preposicionar la pieza y el utillaje para eliminar tiempos muertos sin acelerar la etapa crítica de precisión."
+     "accion": "Preposicionar la pieza y el utillaje para eliminar tiempos muertos sin acelerar la etapa crítica de precisión.",
+     "enMatriz": true
     },
     {
      "n": 32,
-     "accion": "Incorporar indicadores visuales de estado que permitan detectar desviaciones antes de que afecten al lote."
+     "accion": "Incorporar indicadores visuales de estado que permitan detectar desviaciones antes de que afecten al lote.",
+     "enMatriz": true
     },
     {
      "n": 1,
-     "accion": "Segmentar el ciclo: acelerar las etapas no críticas y conservar la velocidad nominal en las operaciones de acabado."
+     "accion": "Segmentar el ciclo: acelerar las etapas no críticas y conservar la velocidad nominal en las operaciones de acabado.",
+     "enMatriz": true
     }
    ],
    "resultado": "Ciclo segmentado con preposicionamiento, que eleva la cadencia global conservando la precisión de las operaciones críticas.",
@@ -854,6 +903,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 11,
    "titulo": "Compactar el volumen del conjunto sin perder resistencia",
    "dominio": "Diseño compacto",
+   "dominioN": 1,
    "nivel": "intermedio",
    "contexto": "El espacio disponible de montaje obliga a reducir el envolvente de la unidad, pero la disminución de secciones compromete la capacidad estructural.",
    "contradiccion": "Reducir el volumen del objeto en movimiento deteriora su resistencia.",
@@ -862,19 +912,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 7,
-     "accion": "Anidar componentes: alojar el tren planetario dentro del propio buje de salida."
+     "accion": "Anidar componentes: alojar el tren planetario dentro del propio buje de salida.",
+     "enMatriz": true
     },
     {
      "n": 17,
-     "accion": "Aprovechar la tercera dimensión, distribuyendo etapas en planos superpuestos en lugar de en línea."
+     "accion": "Aprovechar la tercera dimensión, distribuyendo etapas en planos superpuestos en lugar de en línea.",
+     "enMatriz": false
     },
     {
      "n": 14,
-     "accion": "Sustituir aristas y transiciones rectas por geometrías curvas que reducen la concentración de tensiones."
+     "accion": "Sustituir aristas y transiciones rectas por geometrías curvas que reducen la concentración de tensiones.",
+     "enMatriz": true
     },
     {
      "n": 15,
-     "accion": "Emplear secciones variables optimizadas según el mapa de tensiones en lugar de secciones constantes conservadoras."
+     "accion": "Emplear secciones variables optimizadas según el mapa de tensiones en lugar de secciones constantes conservadoras.",
+     "enMatriz": true
     }
    ],
    "resultado": "Configuración anidada en planos superpuestos con transiciones curvas optimizadas, que reduce el envolvente manteniendo los factores de seguridad.",
@@ -884,6 +938,7 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "id": 12,
    "titulo": "Aumentar la resistencia del diente sin incrementar el módulo",
    "dominio": "Engranajes",
+   "dominioN": 1,
    "nivel": "avanzado",
    "contexto": "El diente resulta insuficiente frente a la tensión de flexión calculada. Elevar el módulo resolvería el problema, pero incrementa el diámetro primitivo, la masa y la distancia entre centros ya fijada.",
    "contradiccion": "Mejorar la resistencia del diente exige mayor módulo, lo que incrementa el peso y altera la geometría de montaje.",
@@ -892,19 +947,23 @@ footer{text-align:center; color:var(--text-dim); font-size:.76rem; padding:24px 
    "principios": [
     {
      "n": 1,
-     "accion": "Aumentar el número de dientes en contacto simultáneo mediante mayor ancho de cara o grado de recubrimiento."
+     "accion": "Aumentar el número de dientes en contacto simultáneo mediante mayor ancho de cara o grado de recubrimiento.",
+     "enMatriz": true
     },
     {
      "n": 8,
-     "accion": "Corregir el perfil mediante desplazamiento de herramienta, engrosando la base del diente sin variar el módulo."
+     "accion": "Corregir el perfil mediante desplazamiento de herramienta, engrosando la base del diente sin variar el módulo.",
+     "enMatriz": true
     },
     {
      "n": 40,
-     "accion": "Emplear un material de mayor resistencia específica o un tratamiento superficial que eleve el límite de fatiga a flexión."
+     "accion": "Emplear un material de mayor resistencia específica o un tratamiento superficial que eleve el límite de fatiga a flexión.",
+     "enMatriz": true
     },
     {
      "n": 15,
-     "accion": "Aplicar modificación de perfil en punta y raíz para suavizar la transición de carga a lo largo del engrane."
+     "accion": "Aplicar modificación de perfil en punta y raíz para suavizar la transición de carga a lo largo del engrane.",
+     "enMatriz": true
     }
    ],
    "resultado": "Dentado con corrección de perfil y tratamiento superficial, que satisface el criterio de resistencia a flexión conservando módulo y distancia entre centros.",
@@ -967,7 +1026,7 @@ PARAMS.forEach(function(p){
 });
 selUp.value = "1"; selDown.value = "14";
 
-function cellKey(up, down){ return down + "-" + up; }
+function cellKey(up, down){ return up + "-" + down; }
 function getPrinciples(up, down){
   var a = MATRIZ[cellKey(up, down)];
   return a ? a : null;
@@ -1052,7 +1111,7 @@ document.getElementById("btnClearFav").addEventListener("click", function(){
 
 /* ---------- matriz ---------- */
 function buildMatrix(){
-  var h = '<table class="mx"><thead><tr><th class="corner">Empeora ▼ / Mejora ▶</th>';
+  var h = '<table class="mx"><thead><tr><th class="corner">Mejora ▼ / Empeora ▶</th>';
   PARAMS.forEach(function(c){
     h += '<th title="' + c.n + '. ' + c.nombre + '" data-col="' + c.n + '">' + c.n + '</th>';
   });
@@ -1063,8 +1122,8 @@ function buildMatrix(){
       if(r.n === c.n){ h += '<td class="diag">—</td>'; return; }
       var v = MATRIZ[r.n + "-" + c.n];
       if(v){
-        h += '<td class="has" data-u="' + c.n + '" data-d="' + r.n + '" title="Mejora ' + c.n +
-             ' / Empeora ' + r.n + ' → Principios ' + v.join(", ") + '">' + v.join(",") + '</td>';
+        h += '<td class="has" data-u="' + r.n + '" data-d="' + c.n + '" title="Mejora ' + r.n +
+             ' / Empeora ' + c.n + ' → Principios ' + v.join(", ") + '">' + v.join(",") + '</td>';
       } else {
         h += '<td></td>';
       }
@@ -1173,8 +1232,9 @@ function renderEjemplos(){
           '<h4>Principios aplicados</h4>' +
           '<ul class="steps">' + e.principios.map(function(pp){
             var pr = prMap[pp.n];
+            var tag = pp.enMatriz === false ? ' <span class="badge niv" style="margin-left:6px;font-size:.66rem">Complementario</span>' : '';
             return '<li><span class="sn">' + pp.n + '</span><span class="st"><b>' +
-              (pr ? pr.nombre : "Principio " + pp.n) + '</b>' + pp.accion + '</span></li>';
+              (pr ? pr.nombre : "Principio " + pp.n) + tag + '</b>' + pp.accion + '</span></li>';
           }).join("") + '</ul>' +
           '<h4>Resultado de diseño</h4><div class="res">' + e.resultado + '</div>' +
           '<div class="note"><b>Verificación. </b>' + e.notas + '</div>' +
