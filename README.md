@@ -1,0 +1,2 @@
+# TRIZ
+Matriz TRIZ
